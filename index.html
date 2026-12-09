@@ -4,34 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>雅思英文練習室</title>
-<meta name="claude:search" content="A personal English study site for IELTS and TOEIC: vocabulary flashcards with spaced repetition, grammar multiple-choice drills with explanations, and academic reading passages with tap-to-look-up words and True/False/Not Given questions. Progress, streaks and accuracy are tracked. Looks like a cobalt exam booklet with yellow highlighter marks; Traditional Chinese interface.">
+<meta name="claude:search" content="A personal English study site for IELTS and TOEIC: vocabulary flashcards with spaced repetition, grammar multiple-choice drills with explanations, and academic reading passages with tap-to-look-up words and True/False/Not Given questions. Progress, streaks and accuracy are tracked. Calm low-glare paper colours with a slate-blue header, soft amber highlights and an optional night mode; Traditional Chinese interface.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday study tool, focused and encouraging
    IDEA an exam booklet with a yellow highlighter: cobalt cover band, white answer sheet, marked key words
    PICTURE the live flashcard drawn large, with interval chips on its buttons
-   COLOUR white sheet, cobalt #1f3fd1 band, highlighter yellow #ffe14d accent, red/green only for right/wrong
+   COLOUR low-glare paper #f4f3ee with soft charcoal ink (no pure black/white), muted slate-blue band, cool blue accent for focus, soft amber highlighter; night mode is dark grey, never black
    TYPE Archivo 800 for English words and figures + Noto Sans TC
    LAYOUT band with title and tabs; card left with today panel right; phone stacks card then panel */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1220);--ink:light-dark(#151823,#eceef6);--mute:light-dark(#5b6172,#a3a9bc);--line:light-dark(#e2e5ee,#262c40);--panel:light-dark(#f4f6fc,#161b2d);--blue:light-dark(#1f3fd1,#7f94ff);--band:#1f3fd1;--hl:light-dark(#ffe14d,#8a7413);--ok:light-dark(#0f8a4b,#52d48f);--bad:light-dark(#c8322b,#ff7b72)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#f4f3ee;--ink:#2e3338;--mute:#5f656b;--line:#dcdad1;--panel:#ebe9e2;--blue:#3d6a96;--band:#34506e;--hl:#f3d98b;--hlink:#2e3338;--ok:#3a7f58;--bad:#b04f46;--edge:#c9c6bb}
+:root[data-mode=night]{color-scheme:dark;--bg:#1f2226;--ink:#d8dad3;--mute:#a0a5aa;--line:#353a40;--panel:#272b30;--blue:#8db0d6;--band:#2a3a4d;--hl:#6e5f2c;--hlink:#ece6cf;--ok:#7cc49a;--bad:#e0887e;--edge:#454b52}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","Archivo",system-ui,sans-serif;overflow-x:clip}
 .en{font-family:"Archivo","Noto Sans TC",sans-serif}
 button{font:inherit;color:inherit;cursor:pointer}
-button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
-.top{background:var(--band);color:#fff;padding:20px max(5vw,16px) 0}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.top{background:var(--band);color:#f1f0ea;padding:20px max(5vw,16px) 0}
 .top .row{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
 .top h1{margin:0;font:800 clamp(26px,4vw,40px)/1.05 "Archivo","Noto Sans TC",sans-serif;letter-spacing:-.02em}
-.top h1 mark{background:linear-gradient(transparent 55%,#ffe14d 55%);color:inherit;padding:0 2px}
+.top h1 mark{background:linear-gradient(transparent 55%,#e9c766 55%);color:inherit;padding:0 2px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:rgba(255,255,255,.14);border-radius:999px;padding:4px 12px;font-size:14px;white-space:nowrap}
+.mode{background:rgba(255,255,255,.12);border:0;border-radius:999px;padding:4px 12px;font-size:14px;color:inherit;min-height:32px}
+.chip{background:rgba(255,255,255,.12);border-radius:999px;padding:4px 12px;font-size:14px;white-space:nowrap}
 .chip b{font-family:Archivo;font-size:16px}
 nav{max-width:1240px;margin:16px auto 0;display:flex;gap:4px;overflow-x:auto}
-nav a{flex:none;color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px 10px 0 0;font-weight:500;opacity:.85}
+nav a{flex:none;color:#f1f0ea;text-decoration:none;padding:10px 16px;border-radius:10px 10px 0 0;font-weight:500;opacity:.85}
 nav a.on{background:var(--bg);color:var(--ink);opacity:1}
 main{max-width:1240px;margin:0 auto;padding:28px max(5vw,16px) 48px}
 .view{display:none}
@@ -42,7 +42,7 @@ h3{font-size:17px;margin:0 0 8px}
 .small{font-size:14px}
 .grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:start}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
-.card{border:2px solid var(--ink);border-radius:18px;min-height:380px;padding:28px;display:flex;flex-direction:column;background:var(--bg);box-shadow:8px 8px 0 var(--blue)}
+.card{border:1.5px solid var(--edge);border-radius:18px;min-height:380px;padding:28px;display:flex;flex-direction:column;background:var(--bg);box-shadow:6px 6px 0 color-mix(in srgb,var(--blue) 30%,var(--bg))}
 .card .meta{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mute)}
 .word{font:800 clamp(40px,7vw,68px)/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:28px 0 6px;overflow-wrap:anywhere}
 .ph{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:18px}
@@ -53,13 +53,13 @@ h3{font-size:17px;margin:0 0 8px}
 .zh{font-size:19px;font-weight:500;margin:0 0 4px}
 .def{color:var(--mute);margin:2px 0;font-size:15px}
 .acts{margin-top:auto;padding-top:24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.btn{min-height:48px;border-radius:12px;border:2px solid var(--ink);background:var(--bg);font-weight:700;padding:6px 10px}
+.btn{min-height:48px;border-radius:12px;border:1.5px solid var(--edge);background:var(--bg);font-weight:700;padding:6px 10px}
 .btn small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
-.btn.main{background:var(--ink);color:var(--bg);grid-column:1/-1}
+.btn.main{background:var(--blue);color:var(--bg);border-color:var(--blue);grid-column:1/-1}
 .btn.g0{border-color:var(--bad)}
 .btn.g3{border-color:var(--ok)}
 .btn:hover{background:var(--panel)}
-.btn.main:hover{background:var(--blue);border-color:var(--blue)}
+.btn.main:hover{background:color-mix(in srgb,var(--blue) 85%,var(--ink));border-color:transparent}
 .kbd{font-size:13px;color:var(--mute);margin-top:10px;text-align:center}
 .big{font:800 40px/1 Archivo,sans-serif}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:12px}
@@ -74,10 +74,10 @@ input[type=search]{width:100%}
 .li{display:grid;grid-template-columns:minmax(7em,auto) minmax(0,1fr) auto;gap:12px;padding:8px 12px;border-bottom:1px solid var(--line);align-items:baseline}
 .li b{font-family:Archivo}
 .tag{font-size:13px;border-radius:999px;padding:1px 8px;background:var(--panel);white-space:nowrap}
-.tag.m{background:var(--hl);color:#151823}
+.tag.m{background:var(--hl);color:var(--hlink)}
 .pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .pill{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;min-height:44px}
-.pill.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pill.on{background:var(--blue);color:var(--bg);border-color:var(--blue)}
 .q{font:500 clamp(19px,2.4vw,24px)/1.5 Archivo,"Noto Sans TC",sans-serif;margin:16px 0 20px}
 .opts{display:grid;gap:10px}
 .opt{text-align:start;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:12px 16px;min-height:48px;font-family:Archivo,"Noto Sans TC",sans-serif;font-size:17px}
@@ -88,7 +88,7 @@ input[type=search]{width:100%}
 .exp{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--panel);display:none}
 .exp.on{display:block}
 .plist{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:16px}
-.pcard{text-align:start;border:2px solid var(--ink);border-radius:14px;background:var(--bg);padding:18px;min-height:150px;display:flex;flex-direction:column;gap:6px}
+.pcard{text-align:start;border:1.5px solid var(--edge);border-radius:14px;background:var(--bg);padding:18px;min-height:150px;display:flex;flex-direction:column;gap:6px}
 .pcard:hover{box-shadow:6px 6px 0 var(--blue)}
 .pcard b{font:700 19px/1.25 Archivo,sans-serif}
 .read{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:start}
@@ -96,8 +96,8 @@ input[type=search]{width:100%}
 .txt p{margin:0 0 1em}
 .w{cursor:pointer;border-radius:3px}
 .w:hover{background:var(--panel);outline:1px solid var(--line)}
-.w.k{background:linear-gradient(transparent 50%,var(--hl) 50%)}
-.w.sel{background:var(--blue);color:#fff}
+.w.k{background:linear-gradient(transparent 50%,var(--hl) 50%);color:inherit}
+.w.sel{background:var(--blue);color:var(--bg)}
 .side{position:sticky;top:16px}
 .look .word{font-size:34px;margin:4px 0}
 .rq{border-top:1px solid var(--line);padding:16px 0}
@@ -119,15 +119,16 @@ input[type=search]{width:100%}
 @media(max-width:860px){.grid,.read{grid-template-columns:minmax(0,1fr)}.side{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:5;padding:0 10px 10px}.side:not(.has){display:none}.look{max-height:46vh;overflow:auto;box-shadow:0 -8px 24px rgba(0,0,0,.18);background:var(--bg)}.read{padding-bottom:40vh}}
 .x{float:right;border:0;background:none;font-size:22px;width:44px;height:44px;margin:-10px -10px 0 0}
 @media(min-width:861px){.x{display:none}}
-@media(max-width:600px){.card{padding:20px;min-height:340px;box-shadow:5px 5px 0 var(--blue)}.acts{grid-template-columns:repeat(2,minmax(0,1fr))}.li{grid-template-columns:minmax(0,1fr) auto}.li .d{grid-column:1/-1;grid-row:2}.txt{font-size:17px}nav a{padding:10px 12px}}
+@media(max-width:600px){.card{padding:20px;min-height:340px;box-shadow:4px 4px 0 color-mix(in srgb,var(--blue) 30%,var(--bg))}.acts{grid-template-columns:repeat(2,minmax(0,1fr))}.li{grid-template-columns:minmax(0,1fr) auto}.li .d{grid-column:1/-1;grid-row:2}.txt{font-size:17px}nav a{padding:10px 12px}}
 @media(prefers-reduced-motion:no-preference){.card.flip .ans{animation:up .25s ease-out}@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
 </style>
+<script>try{if(localStorage.getItem('ielts-mode')==='night')document.documentElement.dataset.mode='night'}catch(e){}</script>
 </head>
 <body>
 <header class="top">
  <div class="row">
   <div><h1>雅思<mark>英文</mark>練習室</h1><div class="sync" id="sync">進度暫存在這個瀏覽器，正在連線雲端同步…</div></div>
-  <div class="chips" id="chips"></div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><div class="chips" id="chips"></div><button class="mode" id="mode" type="button">夜間模式</button></div>
  </div>
  <nav id="nav">
   <a href="#vocab" data-v="vocab">背單字</a><a href="#grammar" data-v="grammar">練文法</a><a href="#reading" data-v="reading">閱讀短文</a><a href="#stats" data-v="stats">學習進度</a><a href="#links" data-v="links">更多資源</a>
@@ -152,7 +153,7 @@ input[type=search]{width:100%}
   <div class="grid">
    <div>
     <div class="pills" id="gtopics"></div>
-    <div class="card" id="gcard" style="box-shadow:8px 8px 0 var(--hl)"></div>
+    <div class="card" id="gcard" style="box-shadow:6px 6px 0 var(--hl)"></div>
    </div>
    <div class="panel"><h3>各主題正確率</h3><div id="gstats"></div><p class="small mute">答錯的題目會收進「錯題本」，答對兩次後自動移出。</p></div>
   </div>
@@ -214,6 +215,12 @@ async function connect(){
   refresh();
  }catch(e){setSync('進度存在這個瀏覽器（雲端暫時無法使用）')}
 }
+
+/* ---------- reading comfort mode ---------- */
+const modeBtn=$('#mode');
+const setModeLabel=()=>{modeBtn.textContent=document.documentElement.dataset.mode==='night'?'日間模式':'夜間模式'};
+modeBtn.onclick=()=>{const n=document.documentElement.dataset.mode==='night';if(n)delete document.documentElement.dataset.mode;else document.documentElement.dataset.mode='night';try{localStorage.setItem('ielts-mode',n?'day':'night')}catch(e){}setModeLabel()};
+setModeLabel();
 
 /* ---------- speech ---------- */
 let tts=null;
