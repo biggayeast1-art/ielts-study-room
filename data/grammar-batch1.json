@@ -1,0 +1,30 @@
+{
+ "source": "Original questions written for this project. Focus: grammar points that matter for IELTS Writing and common errors of Chinese-speaking learners.",
+ "count": 15,
+ "topics": [
+  {"id": "articles", "name": "冠詞 a / an / the / 零冠詞"},
+  {"id": "agreement", "name": "主詞動詞一致"},
+  {"id": "tenses", "name": "時態：現在完成式 vs 過去式"},
+  {"id": "relative", "name": "關係子句"},
+  {"id": "passive", "name": "被動語態"},
+  {"id": "conditionals", "name": "條件句"},
+  {"id": "linking", "name": "連接詞與轉折詞"}
+ ],
+ "questions": [
+  {"id": 1, "topic": "articles", "q": "___ unemployment rate in the region rose sharply in 2020.", "options": ["A", "An", "The", "(no article)"], "answer": 2, "explain": "特指「該地區的失業率」，用 The。"},
+  {"id": 2, "topic": "articles", "q": "___ education is often seen as the key to reducing poverty.", "options": ["A", "An", "The", "(no article)"], "answer": 3, "explain": "泛指抽象概念 education，不加冠詞。"},
+  {"id": 3, "topic": "agreement", "q": "The number of students who study abroad ___ increased over the past decade.", "options": ["have", "has", "are", "were"], "answer": 1, "explain": "主詞是 The number（單數），用 has。對比：A number of students have..."},
+  {"id": 4, "topic": "agreement", "q": "Neither the manager nor the employees ___ satisfied with the new policy.", "options": ["is", "was", "are", "has been"], "answer": 2, "explain": "neither...nor 動詞跟靠近的主詞 employees（複數）一致。"},
+  {"id": 5, "topic": "agreement", "q": "Much of the information on these websites ___ inaccurate.", "options": ["are", "is", "were", "have been"], "answer": 1, "explain": "information 是不可數名詞，用單數動詞 is。"},
+  {"id": 6, "topic": "tenses", "q": "Since 2015, the government ___ several new environmental laws.", "options": ["introduced", "has introduced", "introduces", "had introduced"], "answer": 1, "explain": "Since + 過去時間點，延續到現在，用現在完成式。"},
+  {"id": 7, "topic": "tenses", "q": "The figure ___ to 45% in 2010 and then remained stable.", "options": ["has risen", "rises", "rose", "has been rising"], "answer": 2, "explain": "有明確過去時間 in 2010，用過去式。雅思 Task 1 圖表題常考。"},
+  {"id": 8, "topic": "relative", "q": "Countries ___ invest heavily in education tend to have stronger economies.", "options": ["which they", "who", "that", "what"], "answer": 2, "explain": "先行詞是 Countries（物），用 that 或 which，不能再多一個 they。"},
+  {"id": 9, "topic": "relative", "q": "The city, ___ population has doubled, is facing a housing crisis.", "options": ["that", "which", "whose", "where"], "answer": 2, "explain": "表示「它的人口」，用所有格關係代名詞 whose。"},
+  {"id": 10, "topic": "passive", "q": "Plastic bottles ___ into new products at the factory.", "options": ["recycle", "are recycled", "are recycling", "have recycle"], "answer": 1, "explain": "瓶子是「被」回收，用被動 are recycled。雅思 Task 1 流程圖必考。"},
+  {"id": 11, "topic": "passive", "q": "It ___ that the new policy will reduce traffic by 20%.", "options": ["is expected", "expects", "is expecting", "expected"], "answer": 0, "explain": "It is expected that... 是學術寫作常用的客觀句型。"},
+  {"id": 12, "topic": "conditionals", "q": "If governments ___ more in public transport, fewer people would drive.", "options": ["invest", "invested", "will invest", "had invest"], "answer": 1, "explain": "與現在事實相反的假設：If + 過去式, would + 原形。"},
+  {"id": 13, "topic": "conditionals", "q": "Unless action ___ soon, many species will become extinct.", "options": ["is taken", "will be taken", "takes", "is taking"], "answer": 0, "explain": "unless 子句用現在式表未來；action 是被採取，用被動 is taken。"},
+  {"id": 14, "topic": "linking", "q": "Online learning is flexible. ___, it requires a high level of self-discipline.", "options": ["Therefore", "However", "Moreover", "For example"], "answer": 1, "explain": "前後語意轉折，用 However。"},
+  {"id": 15, "topic": "linking", "q": "___ the high cost, many families still choose private schools.", "options": ["Although", "Despite", "Because", "Even"], "answer": 1, "explain": "後面接名詞片語 the high cost，用 Despite；Although 要接完整子句。"}
+ ]
+}

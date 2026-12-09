@@ -1,0 +1,47 @@
+{
+ "source": "Original passages written for this project (no third-party copyright). IELTS Academic style, about B2 level.",
+ "count": 3,
+ "passages": [
+  {
+   "id": 1,
+   "title": "Why Cities Are Planting Forests on Rooftops",
+   "topic": "Environment",
+   "level": "B2",
+   "text": "Over the past two decades, a growing number of cities have begun to incorporate small forests and gardens into the design of their buildings. These so-called green roofs were once regarded as an expensive luxury, but research now suggests that their benefits are substantial.\n\nThe most obvious advantage is temperature control. In summer, dark roofs absorb heat and release it slowly at night, which helps explain why city centres are often several degrees warmer than surrounding areas. A layer of soil and plants can reduce this effect considerably. Studies in several countries have found that buildings with green roofs need noticeably less energy for air conditioning, an incentive that has persuaded many property owners to install them.\n\nGreen roofs also help cities deal with heavy rain. Instead of running straight into drains, rainwater is retained by the soil and released gradually. As extreme weather becomes more frequent, this function is likely to become more valuable.\n\nNevertheless, the approach is not without problems. A green roof requires regular maintenance, and older buildings may not be strong enough to carry the extra weight. Critics also point out that the ecological value of a rooftop garden depends heavily on which species are planted. A lawn of a single grass type offers little to insects or birds, whereas a mixture of native plants can support a remarkable variety of wildlife.\n\nFor this reason, some city councils now provide grants only when owners can demonstrate that their design will sustain local biodiversity. Whether such policies are sufficient to alter the character of entire cities remains to be seen, but the trend is unlikely to reverse.",
+   "questions": [
+    {"type": "tfng", "q": "Green roofs were originally considered too expensive by many people.", "answer": "TRUE", "explain": "第一段說 green roofs 'were once regarded as an expensive luxury'。"},
+    {"type": "tfng", "q": "Buildings with green roofs use more energy for heating in winter.", "answer": "NOT GIVEN", "explain": "文章只提到夏天冷氣用電減少，沒有提到冬天。"},
+    {"type": "tfng", "q": "All rooftop gardens provide the same benefits for wildlife.", "answer": "FALSE", "explain": "第四段說生態價值 'depends heavily on which species are planted'。"},
+    {"type": "mcq", "q": "What do some city councils now require before giving grants?", "options": ["A. Proof that the building is new", "B. Proof that the design will support local biodiversity", "C. A plan to reduce rainwater", "D. A single type of grass"], "answer": "B", "explain": "最後一段：grants only when owners can demonstrate that their design will sustain local biodiversity。"}
+   ],
+   "key_words": ["incorporate", "substantial", "incentive", "nevertheless", "maintenance", "remarkable", "sustain", "sufficient", "alter", "reverse"]
+  },
+  {
+   "id": 2,
+   "title": "The Science of Forgetting",
+   "topic": "Psychology",
+   "level": "B2",
+   "text": "In the 1880s, the German psychologist Hermann Ebbinghaus conducted a series of experiments on himself. He memorised lists of meaningless syllables and then tested how many he could recall after different periods of time. The results allowed him to draw what is now known as the forgetting curve: a graph showing that most new information is lost within the first few days unless it is reviewed.\n\nEbbinghaus also detected something more encouraging. Each time he reviewed a list, the rate of forgetting slowed down. Information that was revisited at increasing intervals was retained far longer than information studied many times in a single session. This principle, now called spaced repetition, has become one of the most widely supported findings in cognitive science.\n\nModern researchers have refined his ideas. They argue that memory is strengthened most effectively when recall requires some effort. Simply rereading a textbook produces a feeling of familiarity, but this feeling can be misleading. Actively trying to retrieve an answer, even unsuccessfully, appears to change the way information is stored in the brain.\n\nThese insights have practical consequences for language learners. Rather than studying a long list of words the night before an exam, a learner who reviews a smaller number of words every day, and returns to difficult items more frequently, is likely to make more efficient progress. Many vocabulary apps are designed around exactly this mechanism, although the quality of their content varies considerably.",
+   "questions": [
+    {"type": "tfng", "q": "Ebbinghaus used meaningful words in his experiments.", "answer": "FALSE", "explain": "他背的是 'meaningless syllables'（無意義音節）。"},
+    {"type": "tfng", "q": "Reviewing information many times in one session is the most effective method.", "answer": "FALSE", "explain": "第二段說間隔複習比一次複習多遍記得更久。"},
+    {"type": "tfng", "q": "Ebbinghaus's experiments were later repeated with thousands of students.", "answer": "NOT GIVEN", "explain": "文章沒有提到這件事。"},
+    {"type": "mcq", "q": "According to modern researchers, memory becomes stronger when", "options": ["A. a textbook is reread several times", "B. recall requires some effort", "C. information feels familiar", "D. study happens at night"], "answer": "B", "explain": "第三段：memory is strengthened most effectively when recall requires some effort。"}
+   ],
+   "key_words": ["series", "detect", "retain", "cognitive", "insight", "efficient", "mechanism", "considerable"]
+  },
+  {
+   "id": 3,
+   "title": "Remote Work and the Changing Office",
+   "topic": "Work and Society",
+   "level": "B2",
+   "text": "When large numbers of employees were sent home to work in 2020, many managers expected productivity to collapse. In practice, the outcome was more complicated. Some companies reported that output stayed stable or even rose, while others found that cooperation between teams became harder to maintain.\n\nOne explanation lies in the type of work involved. Tasks that require long periods of concentration, such as writing reports or analysing data, often benefit from a quiet home environment. By contrast, activities that depend on informal conversation, such as training new staff or developing new ideas, appear to suffer when people rarely meet in person.\n\nAs a result, many organisations have adopted a hybrid model, in which staff spend part of the week in the office and part at home. Supporters argue that this arrangement offers the best of both worlds. Critics, however, claim that it can create a two-tier workforce, in which those who come into the office more often receive more attention and better opportunities for promotion.\n\nThe physical office is also changing. Instead of rows of identical desks, companies are investing in meeting rooms and shared spaces designed to encourage interaction. Whether these changes will prove permanent is still a matter of dispute, but it seems unlikely that working life will return entirely to its previous form.",
+   "questions": [
+    {"type": "tfng", "q": "All companies saw productivity fall when employees worked from home.", "answer": "FALSE", "explain": "第一段說有些公司產出持平甚至上升。"},
+    {"type": "tfng", "q": "Training new staff seems to be harder when people seldom meet face to face.", "answer": "TRUE", "explain": "第二段：training new staff ... appear to suffer when people rarely meet in person。"},
+    {"type": "mcq", "q": "What concern do critics have about the hybrid model?", "options": ["A. It costs too much", "B. Office workers may get more chances to be promoted", "C. It reduces concentration at home", "D. It requires new desks"], "answer": "B", "explain": "第三段提到 two-tier workforce，常進辦公室的人得到更多升遷機會。"}
+   ],
+   "key_words": ["collapse", "complicated", "cooperation", "identical", "dispute", "unlikely"]
+  }
+ ]
+}
