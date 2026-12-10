@@ -1,0 +1,877 @@
+{
+ "source": "Original questions written for this project, modelled on sentences used in IELTS Writing Task 1 and Task 2.",
+ "topics": [
+  {
+   "id": "wordform",
+   "name": "詞性變化（名詞、形容詞、副詞）"
+  },
+  {
+   "id": "prep",
+   "name": "介系詞（圖表與趨勢）"
+  },
+  {
+   "id": "structure",
+   "name": "句子結構與平行"
+  }
+ ],
+ "questions": [
+  {
+   "id": 16,
+   "topic": "articles",
+   "q": "There was ___ significant increase in the number of tourists between 2015 and 2020.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "(no article)"
+   ],
+   "answer": 0,
+   "explain": "第一次提到、可數單數的 increase，用 a；significant 是子音開頭，所以不用 an。"
+  },
+  {
+   "id": 17,
+   "topic": "articles",
+   "q": "___ United Kingdom had the highest rate of recycling among the countries shown.",
+   "options": [
+    "A",
+    "An",
+    "The",
+    "(no article)"
+   ],
+   "answer": 2,
+   "explain": "含 Kingdom、States、Republic 的國名要加 the。"
+  },
+  {
+   "id": 18,
+   "topic": "articles",
+   "q": "Many people believe that ___ technology has made our lives easier.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "(no article)"
+   ],
+   "answer": 3,
+   "explain": "泛指整體的科技（抽象、不可數），不加冠詞。"
+  },
+  {
+   "id": 19,
+   "topic": "articles",
+   "q": "The proportion of people using public transport rose to ___ third of the population.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "(no article)"
+   ],
+   "answer": 0,
+   "explain": "a third 表示「三分之一」，是固定說法。"
+  },
+  {
+   "id": 20,
+   "topic": "articles",
+   "q": "___ elderly often need more support from their families.",
+   "options": [
+    "A",
+    "An",
+    "The",
+    "(no article)"
+   ],
+   "answer": 2,
+   "explain": "the + 形容詞表示一群人：the elderly、the poor、the young。"
+  },
+  {
+   "id": 21,
+   "topic": "articles",
+   "q": "Spending on healthcare reached ___ peak of $5 billion in 2018.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "(no article)"
+   ],
+   "answer": 0,
+   "explain": "reach a peak of 是 Task 1 常用固定搭配。"
+  },
+  {
+   "id": 22,
+   "topic": "agreement",
+   "q": "Each of the three cities ___ a different approach to waste management.",
+   "options": [
+    "take",
+    "takes",
+    "are taking",
+    "have taken"
+   ],
+   "answer": 1,
+   "explain": "Each of + 複數名詞，主詞是 Each（單數），動詞用 takes。"
+  },
+  {
+   "id": 23,
+   "topic": "agreement",
+   "q": "The majority of the respondents ___ that they preferred working from home.",
+   "options": [
+    "says",
+    "has said",
+    "said",
+    "is saying"
+   ],
+   "answer": 2,
+   "explain": "過去的調查結果用過去式 said；said 單複數同形，避開一致性陷阱。"
+  },
+  {
+   "id": 24,
+   "topic": "agreement",
+   "q": "Research into renewable energy ___ received more funding in recent years.",
+   "options": [
+    "have",
+    "has",
+    "are",
+    "were"
+   ],
+   "answer": 1,
+   "explain": "research 是不可數名詞，搭配單數 has。"
+  },
+  {
+   "id": 25,
+   "topic": "agreement",
+   "q": "One of the most serious problems facing cities today ___ traffic congestion.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "have been"
+   ],
+   "answer": 1,
+   "explain": "One of the + 複數名詞，真正主詞是 One（單數），用 is。"
+  },
+  {
+   "id": 26,
+   "topic": "agreement",
+   "q": "Both the price of housing and the cost of living ___ risen sharply.",
+   "options": [
+    "has",
+    "have",
+    "is",
+    "was"
+   ],
+   "answer": 1,
+   "explain": "Both A and B 是複數主詞，用 have。"
+  },
+  {
+   "id": 27,
+   "topic": "agreement",
+   "q": "The figures for 2020 ___ that online sales doubled compared with the previous year.",
+   "options": [
+    "show",
+    "shows",
+    "is showing",
+    "has shown"
+   ],
+   "answer": 0,
+   "explain": "主詞 figures 是複數，用 show。"
+  },
+  {
+   "id": 28,
+   "topic": "tenses",
+   "q": "Over the last twenty years, the number of cars in the city ___ dramatically.",
+   "options": [
+    "increased",
+    "has increased",
+    "increases",
+    "is increasing"
+   ],
+   "answer": 1,
+   "explain": "Over the last … years 表示從過去延續到現在，用現在完成式。"
+  },
+  {
+   "id": 29,
+   "topic": "tenses",
+   "q": "By 2030, it is predicted that the population ___ 10 million.",
+   "options": [
+    "reaches",
+    "reached",
+    "will have reached",
+    "has reached"
+   ],
+   "answer": 2,
+   "explain": "By + 未來時間點，表示在那之前會完成，用未來完成式。Task 1 預測圖常用。"
+  },
+  {
+   "id": 30,
+   "topic": "tenses",
+   "q": "In 1990, only 20% of households ___ a computer.",
+   "options": [
+    "have",
+    "had",
+    "have had",
+    "are having"
+   ],
+   "answer": 1,
+   "explain": "In 1990 是明確的過去時間，用過去式 had。"
+  },
+  {
+   "id": 31,
+   "topic": "tenses",
+   "q": "Since the new policy was introduced, crime rates ___ steadily.",
+   "options": [
+    "fell",
+    "have fallen",
+    "fall",
+    "had fallen"
+   ],
+   "answer": 1,
+   "explain": "Since + 過去事件，結果延續到現在，用現在完成式。"
+  },
+  {
+   "id": 32,
+   "topic": "tenses",
+   "q": "The figure remained stable until 2005, after which it ___ to rise.",
+   "options": [
+    "begins",
+    "has begun",
+    "began",
+    "will begin"
+   ],
+   "answer": 2,
+   "explain": "描述過去的變化順序，全部用過去式。"
+  },
+  {
+   "id": 33,
+   "topic": "tenses",
+   "q": "Nowadays, more and more young people ___ to live in big cities.",
+   "options": [
+    "chose",
+    "are choosing",
+    "had chosen",
+    "have chose"
+   ],
+   "answer": 1,
+   "explain": "Nowadays 表示當前趨勢，用現在進行式（或現在簡單式）。"
+  },
+  {
+   "id": 34,
+   "topic": "relative",
+   "q": "Students ___ study abroad often become more independent.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "whom"
+   ],
+   "answer": 1,
+   "explain": "先行詞是人（Students），在子句中當主詞，用 who。"
+  },
+  {
+   "id": 35,
+   "topic": "relative",
+   "q": "The year ___ the figure peaked was 2012.",
+   "options": [
+    "which",
+    "when",
+    "where",
+    "what"
+   ],
+   "answer": 1,
+   "explain": "先行詞是時間（The year），子句完整，用 when。"
+  },
+  {
+   "id": 36,
+   "topic": "relative",
+   "q": "Online shopping, ___ has grown rapidly, has changed the retail industry.",
+   "options": [
+    "that",
+    "which",
+    "who",
+    "what"
+   ],
+   "answer": 1,
+   "explain": "逗號後的非限定子句不能用 that，指物用 which。"
+  },
+  {
+   "id": 37,
+   "topic": "relative",
+   "q": "This is the region ___ most of the country's rice is grown.",
+   "options": [
+    "which",
+    "where",
+    "when",
+    "that"
+   ],
+   "answer": 1,
+   "explain": "先行詞是地點，子句是完整的被動句（rice is grown），用 where。"
+  },
+  {
+   "id": 38,
+   "topic": "relative",
+   "q": "Governments should support families ___ income is below the national average.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "that"
+   ],
+   "answer": 2,
+   "explain": "「家庭的收入」表示所有關係，用 whose。"
+  },
+  {
+   "id": 39,
+   "topic": "relative",
+   "q": "___ worries many parents is the amount of time children spend online.",
+   "options": [
+    "That",
+    "Which",
+    "What",
+    "It"
+   ],
+   "answer": 2,
+   "explain": "What 引導名詞子句當主詞，意思是「…的事情」。"
+  },
+  {
+   "id": 40,
+   "topic": "passive",
+   "q": "In the first stage, the raw materials ___ to the factory by truck.",
+   "options": [
+    "transport",
+    "are transported",
+    "are transporting",
+    "transported"
+   ],
+   "answer": 1,
+   "explain": "原料是「被」運送，流程圖用現在式被動。"
+  },
+  {
+   "id": 41,
+   "topic": "passive",
+   "q": "The bridge ___ in 1932 and is still in use today.",
+   "options": [
+    "built",
+    "was built",
+    "has built",
+    "was building"
+   ],
+   "answer": 1,
+   "explain": "橋是被建造的，在過去（1932），用過去式被動。"
+  },
+  {
+   "id": 42,
+   "topic": "passive",
+   "q": "It ___ that the new airport will create thousands of jobs.",
+   "options": [
+    "believes",
+    "is believed",
+    "believed",
+    "is believing"
+   ],
+   "answer": 1,
+   "explain": "It is believed that… 是客觀的學術寫法。"
+  },
+  {
+   "id": 43,
+   "topic": "passive",
+   "q": "After the leaves ___, they are dried in the sun for several days.",
+   "options": [
+    "pick",
+    "are picked",
+    "are picking",
+    "picked"
+   ],
+   "answer": 1,
+   "explain": "葉子是被採摘的，流程描述用現在式被動。"
+  },
+  {
+   "id": 44,
+   "topic": "passive",
+   "q": "Since 2010, several new hospitals ___ in rural areas.",
+   "options": [
+    "have opened",
+    "have been opened",
+    "opened",
+    "were opening"
+   ],
+   "answer": 1,
+   "explain": "醫院是被開設的，加上 Since 2010，用現在完成式被動。"
+  },
+  {
+   "id": 45,
+   "topic": "passive",
+   "q": "More attention should ___ to the mental health of students.",
+   "options": [
+    "pay",
+    "be paid",
+    "be paying",
+    "paid"
+   ],
+   "answer": 1,
+   "explain": "情態動詞 + be + 過去分詞：should be paid。"
+  },
+  {
+   "id": 46,
+   "topic": "conditionals",
+   "q": "If the government had invested earlier, the problem ___ so serious.",
+   "options": [
+    "would not become",
+    "would not have become",
+    "will not become",
+    "had not become"
+   ],
+   "answer": 1,
+   "explain": "與過去事實相反：If + had p.p., would have p.p.。"
+  },
+  {
+   "id": 47,
+   "topic": "conditionals",
+   "q": "If people ___ more vegetables, they would be healthier.",
+   "options": [
+    "eat",
+    "ate",
+    "will eat",
+    "have eaten"
+   ],
+   "answer": 1,
+   "explain": "與現在事實相反的假設：If + 過去式, would + 原形。"
+  },
+  {
+   "id": 48,
+   "topic": "conditionals",
+   "q": "If the price of petrol rises, more people ___ public transport.",
+   "options": [
+    "use",
+    "will use",
+    "would use",
+    "used"
+   ],
+   "answer": 1,
+   "explain": "真實可能發生的情況：If + 現在式, will + 原形。"
+  },
+  {
+   "id": 49,
+   "topic": "conditionals",
+   "q": "___ more funding be provided, the research could be completed sooner.",
+   "options": [
+    "Were",
+    "Should",
+    "Unless",
+    "Had"
+   ],
+   "answer": 1,
+   "explain": "Should 開頭的倒裝條件句 = If more funding should be provided，正式寫作常用。"
+  },
+  {
+   "id": 50,
+   "topic": "conditionals",
+   "q": "Students will not improve ___ they practise regularly.",
+   "options": [
+    "if",
+    "unless",
+    "when",
+    "as long as"
+   ],
+   "answer": 1,
+   "explain": "unless = if not：除非經常練習，否則不會進步。"
+  },
+  {
+   "id": 51,
+   "topic": "conditionals",
+   "q": "Provided that the weather ___ good, the festival will take place outdoors.",
+   "options": [
+    "is",
+    "will be",
+    "would be",
+    "was"
+   ],
+   "answer": 0,
+   "explain": "provided that 與 if 一樣，條件子句用現在式表示未來。"
+  },
+  {
+   "id": 52,
+   "topic": "linking",
+   "q": "The cost of living has risen. ___, wages have remained the same.",
+   "options": [
+    "Therefore",
+    "Meanwhile",
+    "For instance",
+    "Similarly"
+   ],
+   "answer": 1,
+   "explain": "兩件同時發生、形成對比的事，用 Meanwhile。"
+  },
+  {
+   "id": 53,
+   "topic": "linking",
+   "q": "Some people prefer living in the countryside ___ it is quieter.",
+   "options": [
+    "because",
+    "because of",
+    "despite",
+    "although"
+   ],
+   "answer": 0,
+   "explain": "後面接完整子句（it is quieter），用 because；because of 要接名詞。"
+  },
+  {
+   "id": 54,
+   "topic": "linking",
+   "q": "Fast food is cheap and convenient. ___, it is often high in fat and salt.",
+   "options": [
+    "Moreover",
+    "On the other hand",
+    "As a result",
+    "In addition"
+   ],
+   "answer": 1,
+   "explain": "前面講優點、後面講缺點，用 On the other hand 轉折。"
+  },
+  {
+   "id": 55,
+   "topic": "linking",
+   "q": "Exercise improves physical health. ___, it can reduce stress.",
+   "options": [
+    "However",
+    "Furthermore",
+    "Otherwise",
+    "Instead"
+   ],
+   "answer": 1,
+   "explain": "補充另一個好處，用 Furthermore。"
+  },
+  {
+   "id": 56,
+   "topic": "linking",
+   "q": "___ the fact that it was expensive, the project was a success.",
+   "options": [
+    "Although",
+    "Despite",
+    "Even though",
+    "However"
+   ],
+   "answer": 1,
+   "explain": "Despite the fact that + 子句；Although 不能接 the fact that 這種名詞片語開頭的結構。"
+  },
+  {
+   "id": 57,
+   "topic": "linking",
+   "q": "Car use has increased. ___, air pollution has become worse.",
+   "options": [
+    "Consequently",
+    "Nevertheless",
+    "In contrast",
+    "For example"
+   ],
+   "answer": 0,
+   "explain": "前因後果，用 Consequently（因此）。"
+  },
+  {
+   "id": 58,
+   "topic": "wordform",
+   "q": "The government should focus on ___ growth rather than short-term profits.",
+   "options": [
+    "economy",
+    "economic",
+    "economical",
+    "economically"
+   ],
+   "answer": 1,
+   "explain": "修飾名詞 growth 要用形容詞 economic（經濟的）；economical 是「節省的」。"
+  },
+  {
+   "id": 59,
+   "topic": "wordform",
+   "q": "The number of visitors increased ___ between 2000 and 2010.",
+   "options": [
+    "significant",
+    "significance",
+    "significantly",
+    "signify"
+   ],
+   "answer": 2,
+   "explain": "修飾動詞 increased 要用副詞 significantly。"
+  },
+  {
+   "id": 60,
+   "topic": "wordform",
+   "q": "There was a ___ in the unemployment rate after 2008.",
+   "options": [
+    "rose",
+    "rise",
+    "risen",
+    "raise"
+   ],
+   "answer": 1,
+   "explain": "冠詞 a 後面接名詞 rise；raise 是及物動詞「提高」。"
+  },
+  {
+   "id": 61,
+   "topic": "wordform",
+   "q": "Many people are not ___ of the dangers of a poor diet.",
+   "options": [
+    "aware",
+    "awareness",
+    "awarely",
+    "awaring"
+   ],
+   "answer": 0,
+   "explain": "be aware of 是固定用法，aware 為形容詞。"
+  },
+  {
+   "id": 62,
+   "topic": "wordform",
+   "q": "The ___ of new technology has changed the way we work.",
+   "options": [
+    "develop",
+    "developed",
+    "development",
+    "developing"
+   ],
+   "answer": 2,
+   "explain": "The ___ of 中間要放名詞，用 development。"
+  },
+  {
+   "id": 63,
+   "topic": "wordform",
+   "q": "Children who read regularly tend to be more ___ at school.",
+   "options": [
+    "success",
+    "succeed",
+    "successful",
+    "successfully"
+   ],
+   "answer": 2,
+   "explain": "be 動詞後面接形容詞 successful。"
+  },
+  {
+   "id": 64,
+   "topic": "wordform",
+   "q": "Air pollution has a ___ effect on people's health.",
+   "options": [
+    "harm",
+    "harmful",
+    "harmfully",
+    "harmed"
+   ],
+   "answer": 1,
+   "explain": "修飾名詞 effect，用形容詞 harmful。"
+  },
+  {
+   "id": 65,
+   "topic": "wordform",
+   "q": "Sales fell ___ in the first quarter but recovered later in the year.",
+   "options": [
+    "slight",
+    "slightly",
+    "slightness",
+    "slighter"
+   ],
+   "answer": 1,
+   "explain": "修飾動詞 fell，用副詞 slightly。Task 1 常用。"
+  },
+  {
+   "id": 66,
+   "topic": "prep",
+   "q": "The price of oil rose ___ $40 ___ $70 per barrel.",
+   "options": [
+    "from / to",
+    "by / to",
+    "at / by",
+    "in / at"
+   ],
+   "answer": 0,
+   "explain": "從某數值上升到某數值：rise from X to Y。"
+  },
+  {
+   "id": 67,
+   "topic": "prep",
+   "q": "The unemployment rate decreased ___ 2%, from 7% to 5%.",
+   "options": [
+    "to",
+    "by",
+    "at",
+    "of"
+   ],
+   "answer": 1,
+   "explain": "表示變化的幅度用 by；to 表示變化後的數值。"
+  },
+  {
+   "id": 68,
+   "topic": "prep",
+   "q": "There was a sharp increase ___ the number of online shoppers.",
+   "options": [
+    "of",
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": 1,
+   "explain": "an increase in + 某事物（增加的是什麼）。an increase of + 數量。"
+  },
+  {
+   "id": 69,
+   "topic": "prep",
+   "q": "The figure stood ___ 30% in 2000.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "with"
+   ],
+   "answer": 2,
+   "explain": "stand at + 數值，表示當時的數值。"
+  },
+  {
+   "id": 70,
+   "topic": "prep",
+   "q": "There was an increase ___ 500 students in the number of applicants.",
+   "options": [
+    "in",
+    "of",
+    "by",
+    "at"
+   ],
+   "answer": 1,
+   "explain": "an increase of + 數量（增加了多少）。"
+  },
+  {
+   "id": 71,
+   "topic": "prep",
+   "q": "Many young people are interested ___ working abroad.",
+   "options": [
+    "on",
+    "for",
+    "in",
+    "at"
+   ],
+   "answer": 2,
+   "explain": "be interested in + V-ing。"
+  },
+  {
+   "id": 72,
+   "topic": "prep",
+   "q": "The government should spend more money ___ education.",
+   "options": [
+    "for",
+    "on",
+    "in",
+    "to"
+   ],
+   "answer": 1,
+   "explain": "spend money on + 事物。"
+  },
+  {
+   "id": 73,
+   "topic": "prep",
+   "q": "Living in a city has a negative impact ___ mental health.",
+   "options": [
+    "to",
+    "for",
+    "on",
+    "in"
+   ],
+   "answer": 2,
+   "explain": "have an impact / effect on + 對象。"
+  },
+  {
+   "id": 74,
+   "topic": "structure",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Many people move to cities, they want better jobs.",
+    "Many people move to cities because they want better jobs.",
+    "Many people move to cities. Because they want better jobs.",
+    "Many people moving to cities because they want better jobs."
+   ],
+   "answer": 1,
+   "explain": "A 是逗號連接兩個句子（run-on）；C 的 Because 子句單獨成句是片段；D 缺少主要動詞。"
+  },
+  {
+   "id": 75,
+   "topic": "structure",
+   "q": "The new policy aims to reduce traffic, improve air quality and ___ public health.",
+   "options": [
+    "protecting",
+    "protects",
+    "protect",
+    "to protecting"
+   ],
+   "answer": 2,
+   "explain": "平行結構：to reduce, improve and protect，都用原形動詞。"
+  },
+  {
+   "id": 76,
+   "topic": "structure",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Although prices rose, but demand stayed high.",
+    "Although prices rose, demand stayed high.",
+    "Although prices rose, however demand stayed high.",
+    "Prices rose, although, demand stayed high."
+   ],
+   "answer": 1,
+   "explain": "Although 和 but 不能同時使用，中文習慣「雖然…但是」是常見錯誤。"
+  },
+  {
+   "id": 77,
+   "topic": "structure",
+   "q": "Studying abroad is not only expensive ___ emotionally challenging.",
+   "options": [
+    "and also",
+    "but also",
+    "or also",
+    "as well"
+   ],
+   "answer": 1,
+   "explain": "not only … but also 是固定搭配。"
+  },
+  {
+   "id": 78,
+   "topic": "structure",
+   "q": "Which sentence is correct?",
+   "options": [
+    "The reason is because the cost is too high.",
+    "The reason is that the cost is too high.",
+    "The reason is the cost too high.",
+    "The reason why is because the cost is too high."
+   ],
+   "answer": 1,
+   "explain": "The reason is that… 才正確；reason 和 because 意思重複。"
+  },
+  {
+   "id": 79,
+   "topic": "structure",
+   "q": "___ is important for children to learn a second language.",
+   "options": [
+    "This",
+    "It",
+    "That",
+    "There"
+   ],
+   "answer": 1,
+   "explain": "虛主詞 It 代替後面的 to learn…，It is important to…。"
+  },
+  {
+   "id": 80,
+   "topic": "structure",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Nowadays, there are many people use smartphones.",
+    "Nowadays, many people use smartphones.",
+    "Nowadays, there have many people using smartphones.",
+    "Nowadays, it has many people use smartphones."
+   ],
+   "answer": 1,
+   "explain": "There are many people use… 一句兩個動詞，是華人常見錯誤。直接寫 many people use 最自然。"
+  },
+  {
+   "id": 81,
+   "topic": "structure",
+   "q": "Which sentence is correct?",
+   "options": [
+    "In my opinion, I think that schools should teach cooking.",
+    "In my opinion, schools should teach cooking.",
+    "In my opinion that schools should teach cooking.",
+    "My opinion is schools should teach cooking."
+   ],
+   "answer": 1,
+   "explain": "In my opinion 和 I think 意思重複，只用一個即可。"
+  }
+ ]
+}

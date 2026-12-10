@@ -1,0 +1,373 @@
+{
+ "source": "Original error-correction items written for this project, based on frequent mistakes in IELTS Writing by Chinese-speaking learners. Each sentence has four underlined parts; exactly one is wrong.",
+ "items": [
+  {
+   "id": 1,
+   "topic": "agreement",
+   "s": "The number of [students] who study abroad [have] increased [steadily] [since] 2010.",
+   "answer": 1,
+   "fix": "has",
+   "explain": "主詞是 The number（單數），動詞用 has。"
+  },
+  {
+   "id": 2,
+   "topic": "agreement",
+   "s": "[Each] of the [countries] in the chart [show] a [different] pattern.",
+   "answer": 2,
+   "fix": "shows",
+   "explain": "Each of … 主詞是 Each（單數），動詞要加 s。"
+  },
+  {
+   "id": 3,
+   "topic": "agreement",
+   "s": "The [information] provided by these websites [are] often [out of date] and [unreliable].",
+   "answer": 1,
+   "fix": "is",
+   "explain": "information 是不可數名詞，用 is。"
+  },
+  {
+   "id": 4,
+   "topic": "agreement",
+   "s": "One of the [main] [reason] for this trend [is] the rising [cost] of housing.",
+   "answer": 1,
+   "fix": "reasons",
+   "explain": "One of the + 複數名詞：one of the main reasons。"
+  },
+  {
+   "id": 5,
+   "topic": "agreement",
+   "s": "[Everyone] in the class [have] [access] to a computer [at home].",
+   "answer": 1,
+   "fix": "has",
+   "explain": "Everyone 視為單數，用 has。"
+  },
+  {
+   "id": 6,
+   "topic": "articles",
+   "s": "[The] percentage of people who own [a] car [rose] to 60% in [a] 2015.",
+   "answer": 3,
+   "fix": "（刪除 a）",
+   "explain": "年份前面不加冠詞：in 2015。"
+  },
+  {
+   "id": 7,
+   "topic": "articles",
+   "s": "In [the] modern society, people [rely] heavily [on] [their] smartphones.",
+   "answer": 0,
+   "fix": "（刪除 the）",
+   "explain": "泛指「現代社會」用 in modern society，不加 the。"
+  },
+  {
+   "id": 8,
+   "topic": "articles",
+   "s": "[The] graph shows [an] information [about] energy use [in] three countries.",
+   "answer": 1,
+   "fix": "（刪除 an）",
+   "explain": "information 不可數，不能加 an。"
+  },
+  {
+   "id": 10,
+   "topic": "articles",
+   "s": "Children should spend [more] time [in] [the] nature [instead of] playing video games.",
+   "answer": 2,
+   "fix": "（刪除 the）",
+   "explain": "泛指大自然 nature 不加 the。"
+  },
+  {
+   "id": 11,
+   "topic": "tenses",
+   "s": "Since 2000, the [population] of the city [grew] [by] almost [a third].",
+   "answer": 1,
+   "fix": "has grown",
+   "explain": "Since + 過去時間點，延續到現在，用現在完成式 has grown。"
+  },
+  {
+   "id": 12,
+   "topic": "tenses",
+   "s": "In 1995, [only] 10% of homes [have] [had] internet [access].",
+   "answer": 1,
+   "fix": "（刪除 have）",
+   "explain": "In 1995 是明確的過去時間，用過去式 had，不用現在完成式。"
+  },
+  {
+   "id": 13,
+   "topic": "tenses",
+   "s": "The figure [reached] a peak in 2008 and then [falls] [sharply] [over] the next two years.",
+   "answer": 1,
+   "fix": "fell",
+   "explain": "描述過去的變化，前後時態一致，用過去式 fell。"
+  },
+  {
+   "id": 14,
+   "topic": "tenses",
+   "s": "By 2050, the number of elderly people [is expected] to [doubled], [which] [will] put pressure on hospitals.",
+   "answer": 1,
+   "fix": "double",
+   "explain": "to 後面接原形動詞：is expected to double。"
+  },
+  {
+   "id": 15,
+   "topic": "tenses",
+   "s": "[Since] the pandemic, many companies [allow] employees to work [from] home [more often].",
+   "answer": 1,
+   "fix": "have allowed",
+   "explain": "Since + 過去時間點，延續到現在，用現在完成式 have allowed。"
+  },
+  {
+   "id": 16,
+   "topic": "relative",
+   "s": "People [who] [lives] in cities [often] have [better] access to healthcare.",
+   "answer": 1,
+   "fix": "live",
+   "explain": "who 指 People（複數），子句動詞用 live。"
+  },
+  {
+   "id": 17,
+   "topic": "relative",
+   "s": "The internet, [that] was [invented] in the [last] century, has [transformed] communication.",
+   "answer": 0,
+   "fix": "which",
+   "explain": "逗號後的非限定子句要用 which，不能用 that。"
+  },
+  {
+   "id": 18,
+   "topic": "relative",
+   "s": "This is the city [which] I [was born] and [grew up], [and] I still love it.",
+   "answer": 0,
+   "fix": "where",
+   "explain": "子句 I was born 已完整，先行詞是地點，用 where（或 in which）。"
+  },
+  {
+   "id": 19,
+   "topic": "relative",
+   "s": "Students [whose] parents [are] teachers [tend to] [performing] better at school.",
+   "answer": 3,
+   "fix": "perform",
+   "explain": "tend to 後面接原形動詞 perform。"
+  },
+  {
+   "id": 20,
+   "topic": "passive",
+   "s": "In the next stage, the bottles [are] [collected] and [transport] [to] a recycling plant.",
+   "answer": 2,
+   "fix": "transported",
+   "explain": "and 連接兩個被動：are collected and transported。"
+  },
+  {
+   "id": 21,
+   "topic": "passive",
+   "s": "The museum [was] [built] in 1890 and [has] [visit] by millions of people since then.",
+   "answer": 3,
+   "fix": "been visited",
+   "explain": "博物館是被參觀的，要用現在完成式被動 has been visited。"
+  },
+  {
+   "id": 22,
+   "topic": "passive",
+   "s": "[It] is [widely] [believe] that exercise [improves] mental health.",
+   "answer": 2,
+   "fix": "believed",
+   "explain": "被動句型 It is believed that…，要用過去分詞。"
+  },
+  {
+   "id": 23,
+   "topic": "passive",
+   "s": "A new law [should] [introduce] to [reduce] plastic [waste].",
+   "answer": 1,
+   "fix": "be introduced",
+   "explain": "法律是被推行的：should be introduced。"
+  },
+  {
+   "id": 24,
+   "topic": "passive",
+   "s": "The data [was] [collecting] [from] 500 [participants] in 2019.",
+   "answer": 1,
+   "fix": "collected",
+   "explain": "被動語態是 be + 過去分詞：was collected。"
+  },
+  {
+   "id": 25,
+   "topic": "conditionals",
+   "s": "If people [would use] public transport more, there [would be] [less] [traffic].",
+   "answer": 0,
+   "fix": "used",
+   "explain": "與現在事實相反的假設，If 子句用過去式 used，不用 would。"
+  },
+  {
+   "id": 26,
+   "topic": "conditionals",
+   "s": "If the government [will raise] taxes, [many] businesses [will] [move] abroad.",
+   "answer": 0,
+   "fix": "raises",
+   "explain": "If 條件子句用現在式表示未來：If the government raises taxes。"
+  },
+  {
+   "id": 27,
+   "topic": "conditionals",
+   "s": "If I [had known] about the course earlier, I [would] [apply] [for] it.",
+   "answer": 2,
+   "fix": "have applied",
+   "explain": "與過去事實相反：would have applied。"
+  },
+  {
+   "id": 28,
+   "topic": "linking",
+   "s": "[Although] online learning is flexible, [but] it [requires] [strong] self-discipline.",
+   "answer": 1,
+   "fix": "（刪除 but）",
+   "explain": "Although 和 but 不能同時使用。"
+  },
+  {
+   "id": 29,
+   "topic": "linking",
+   "s": "[Despite] it was raining, [the] event [was] [held] outdoors.",
+   "answer": 0,
+   "fix": "Although",
+   "explain": "後面是完整子句 it was raining，要用 Although；Despite 接名詞。"
+  },
+  {
+   "id": 30,
+   "topic": "linking",
+   "s": "Many people [prefer] cars [because of] they are [more] [convenient].",
+   "answer": 1,
+   "fix": "because",
+   "explain": "後面是子句 they are…，用 because；because of 接名詞。"
+  },
+  {
+   "id": 31,
+   "topic": "linking",
+   "s": "Fast food is cheap. [Besides], [it] is [often] [unhealthy] for children.",
+   "answer": 0,
+   "fix": "However",
+   "explain": "前面說優點、後面說缺點，需要轉折詞 However；Besides 表示補充。"
+  },
+  {
+   "id": 32,
+   "topic": "wordform",
+   "s": "The [economy] [situation] in many [countries] [has improved].",
+   "answer": 0,
+   "fix": "economic",
+   "explain": "修飾名詞 situation 要用形容詞 economic。"
+  },
+  {
+   "id": 33,
+   "topic": "wordform",
+   "s": "The number of tourists [increased] [significant] [between] 2010 [and] 2015.",
+   "answer": 1,
+   "fix": "significantly",
+   "explain": "修飾動詞 increased 要用副詞 significantly。"
+  },
+  {
+   "id": 34,
+   "topic": "wordform",
+   "s": "[Young] people should be [more] [responsibility] for [their] own health.",
+   "answer": 2,
+   "fix": "responsible",
+   "explain": "be 動詞後面要接形容詞 responsible。"
+  },
+  {
+   "id": 35,
+   "topic": "wordform",
+   "s": "There [was] a [dramatically] [rise] in house [prices] last year.",
+   "answer": 1,
+   "fix": "dramatic",
+   "explain": "修飾名詞 rise 要用形容詞 dramatic。"
+  },
+  {
+   "id": 36,
+   "topic": "wordform",
+   "s": "Technology has [made] [our] lives [more] [convenience].",
+   "answer": 3,
+   "fix": "convenient",
+   "explain": "make + 受詞 + 形容詞：more convenient。"
+  },
+  {
+   "id": 37,
+   "topic": "prep",
+   "s": "The price of coffee [rose] [from] $2 [at] $3 [between] 2018 and 2020.",
+   "answer": 2,
+   "fix": "to",
+   "explain": "rise from X to Y：從某數值上升到某數值。"
+  },
+  {
+   "id": 38,
+   "topic": "prep",
+   "s": "There [was] a [sharp] increase [of] the number [of] cars on the road.",
+   "answer": 2,
+   "fix": "in",
+   "explain": "an increase in + 增加的事物；an increase of + 數量。"
+  },
+  {
+   "id": 39,
+   "topic": "prep",
+   "s": "[Many] parents [worry] [for] the amount of time children spend [online].",
+   "answer": 2,
+   "fix": "about",
+   "explain": "worry about + 擔心的事。"
+  },
+  {
+   "id": 40,
+   "topic": "prep",
+   "s": "Governments [should] [invest] more money [to] [renewable] energy.",
+   "answer": 2,
+   "fix": "in",
+   "explain": "invest (money) in + 投資標的。"
+  },
+  {
+   "id": 41,
+   "topic": "prep",
+   "s": "Social media [has] [a] huge [influence] [to] young people.",
+   "answer": 3,
+   "fix": "on",
+   "explain": "have an influence on + 對象。"
+  },
+  {
+   "id": 42,
+   "topic": "structure",
+   "s": "Nowadays, there [are] [many] people [use] [smartphones] every day.",
+   "answer": 2,
+   "fix": "using（或刪除 there are）",
+   "explain": "一句不能有兩個主要動詞。改成 there are many people using… 或 many people use…。"
+  },
+  {
+   "id": 43,
+   "topic": "structure",
+   "s": "The aim of the policy is to [reduce] crime, [improving] safety and [create] [more] jobs.",
+   "answer": 1,
+   "fix": "improve",
+   "explain": "平行結構：to reduce, improve and create，都用原形。"
+  },
+  {
+   "id": 44,
+   "topic": "structure",
+   "s": "The reason [for] this [is] [because] house prices [are] too high.",
+   "answer": 2,
+   "fix": "that",
+   "explain": "The reason is that…；reason 和 because 意思重複。"
+  },
+  {
+   "id": 45,
+   "topic": "structure",
+   "s": "[In my opinion], [I think] [that] schools [should] teach life skills.",
+   "answer": 1,
+   "fix": "（刪除 I think）",
+   "explain": "In my opinion 和 I think 意思重複，保留一個即可。"
+  },
+  {
+   "id": 46,
+   "topic": "structure",
+   "s": "Many people move [to] cities, [they] [want] [better] jobs.",
+   "answer": 1,
+   "fix": "because they",
+   "explain": "兩個完整句子不能只用逗號連接（run-on），要加連接詞 because。"
+  },
+  {
+   "id": 47,
+   "topic": "structure",
+   "s": "[It] is [important] for students [learning] [how to] manage their time.",
+   "answer": 2,
+   "fix": "to learn",
+   "explain": "It is important for sb to do sth：for students to learn。"
+  }
+ ]
+}
