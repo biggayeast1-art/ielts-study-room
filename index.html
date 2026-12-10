@@ -507,6 +507,9 @@ function renderG(){
   box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>answerG(+b.dataset.i));
   $('#gnext button').onclick=()=>{pickG();gDone=false;renderG()};
  }
+ gStats();
+}
+function gStats(){
  const st=G.topics.map(t=>{const qs=G.questions.filter(q=>q.topic===t.id);let c=0,a=0;qs.forEach(q=>{const s=S.grammar.q[q.id];if(s){c+=s.tc||0;a+=s.ta||0}});return {n:t.name,p:a?Math.round(c/a*100):null,a}});
  $('#gstats').innerHTML=st.map(s=>`<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;gap:8px"><span class="small">${esc(s.n)}</span><b class="small en">${s.p===null?'未作答':s.p+'%'}</b></div><div class="bar"><i style="width:${s.p||0}%"></i></div></div>`).join('');
 }
@@ -517,7 +520,7 @@ function answerG(i){
  S.grammar.q[gq.id]=s;save('grammar');bump('g');
  document.querySelectorAll('#gcard .opt').forEach((b,j)=>{b.disabled=true;if(j===gq.answer)b.classList.add('ok');else if(j===i)b.classList.add('no')});
  const e=$('#gexp');e.innerHTML=`<p class="res ${ok?'ok':'no'}" style="margin:0 0 6px">${ok?'答對了':'答錯了，正確答案是 '+String.fromCharCode(65+gq.answer)}</p><p style="margin:0">${esc(gq.explain)}</p>`;e.classList.add('on');
- $('#gnext').style.display='block';renderChips();
+ $('#gnext').style.display='block';gStats();renderChips();
 }
 
 /* ---------- reading ---------- */
