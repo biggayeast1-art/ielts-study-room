@@ -158,7 +158,9 @@ input[type=search]{width:100%}
  <section class="view" id="v-vocab">
   <div class="grid">
    <div><div class="pills" id="vmode"><button class="pill on" data-m="daily">每日進度</button><button class="pill" data-m="quiz">隨機練習</button></div><div id="cardbox"><div class="card"><p class="mute">載入單字中…</p></div></div></div>
-   <div class="panel">
+   <div>
+   <div class="panel" id="sideQuiz" hidden></div>
+   <div class="panel" id="sideDaily">
     <h3>今天的單字</h3>
     <div class="stats" id="todayStats"></div>
     <label class="set" for="newPer">每天新字 <select id="newPer"><option>10</option><option>15</option><option>20</option><option>30</option><option>40</option></select> 個</label>
@@ -166,6 +168,7 @@ input[type=search]{width:100%}
     <h3 style="margin-top:18px">單字表</h3>
     <input type="search" id="q" placeholder="搜尋英文或中文" aria-label="搜尋單字">
     <div class="list" id="wlist"></div>
+   </div>
    </div>
   </div>
  </section>
@@ -206,7 +209,7 @@ const SPK='<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.
 
 /* ---------- storage: browser first, cloud when available ---------- */
 const KEYS=['srs','grammar','reading','mine','log','settings','quiz'];
-const S={srs:{cards:{}},grammar:{q:{}},reading:{done:{}},mine:{words:{}},log:{days:{}},settings:{newPer:15},quiz:{w:{}}};
+const S={srs:{cards:{}},grammar:{q:{}},reading:{done:{}},mine:{words:{}},log:{days:{}},settings:{newPer:15},quiz:{w:{},days:{},type:{}}};
 let db=null,uid=null;
 for(const k of KEYS){try{const v=JSON.parse(localStorage.getItem('ielts-'+k));if(v)S[k]=v}catch(e){}}
 const timers={};
@@ -309,7 +312,7 @@ function renderCard(){
  if(!V.length)return;
  if(vmode==='quiz')return renderQuiz();
  cur=queue[0];
- if(!cur){Q=null;box.innerHTML='<div class="card"><div class="empty"><div class="big">今天完成了</div><p class="mute">今天的複習和新字都完成了。想多練可以切到「隨機練習」，或再加一些新字。</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px"><button class="btn" id="more" style="padding:0 18px">再加 10 個新字</button><button class="btn main" id="toquiz" style="padding:0 18px;grid-column:auto">去隨機練習</button></div></div></div>';$('#more').onclick=()=>{S.settings.newPer=(+S.settings.newPer||15)+10;save('settings');$('#newPer').value=String(S.settings.newPer);refresh()};$('#toquiz').onclick=()=>{vmode='quiz';renderCard()};return}
+ if(!cur){Q=null;box.innerHTML='<div class="card"><div class="empty"><div class="big">今天完成了</div><p class="mute">今天的複習和新字都完成了。想多練可以切到「隨機練習」，或再加一些新字。</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px"><button class="btn" id="more" style="padding:0 18px">再加 10 個新字</button><button class="btn main" id="toquiz" style="padding:0 18px;grid-column:auto">去隨機練習</button></div></div></div>';$('#more').onclick=()=>{S.settings.newPer=(+S.settings.newPer||15)+10;save('settings');$('#newPer').value=String(S.settings.newPer);refresh()};$('#toquiz').onclick=()=>{vmode='quiz';renderCard();renderSide()};return}
  if(!Q||Q.c!==cur)Q=makeQ(cur,typeFor(cur,false));
  const isNew=!S.srs.cards[cur.id];
  drawQ(box,`<span>${isNew?'新字':'複習'}${cur.mine?'・從閱讀加入':''}</span><span>今天還剩 ${queue.length} 個</span>`);
@@ -367,7 +370,9 @@ function finish(ok){
  }else{
   quiz.n++;if(ok===true)quiz.right++;
   if(!S.quiz.w)S.quiz.w={};const st=S.quiz.w[c.id]||{c:0,w:0};
-  if(ok===true){st.c++;st.s=(st.s||0)+1}else{st.w++;st.s=0}st.t=Date.now();S.quiz.w[c.id]=st;save('quiz');
+  if(ok===true){st.c++;st.s=(st.s||0)+1}else{st.w++;st.s=0}st.t=Date.now();S.quiz.w[c.id]=st;
+  const dk=today();S.quiz.days=S.quiz.days||{};const dd=S.quiz.days[dk]||{n:0,c:0};dd.n++;if(ok===true)dd.c++;S.quiz.days[dk]=dd;
+  S.quiz.type=S.quiz.type||{};const tk=q.type==='spell'?'spell':'mc';const tt=S.quiz.type[tk]||{n:0,c:0};tt.n++;if(ok===true)tt.c++;S.quiz.type[tk]=tt;save('quiz');
   const s=S.srs.cards[c.id];
   if(s&&ok!==true){s.d=today();s.e=Math.max(1.3,s.e-.1);save('srs');q.next='已排進今天的每日複習'}
   bump('v');
@@ -405,7 +410,7 @@ function renderQuiz(){
  if(!Q||Q.c!==c)Q=makeQ(c,typeFor(c,true));
  drawQ(box,`<span>隨機練習・${esc(levelOf(c))}</span><span>本次 ${quiz.right} / ${quiz.n}</span>`);
 }
-document.querySelectorAll('#vmode .pill').forEach(b=>b.onclick=()=>{if(vmode===b.dataset.m)return;vmode=b.dataset.m;Q=null;renderCard()});
+document.querySelectorAll('#vmode .pill').forEach(b=>b.onclick=()=>{if(vmode===b.dataset.m)return;vmode=b.dataset.m;Q=null;renderCard();renderSide()});
 document.addEventListener('keydown',e=>{
  if(location.hash&&location.hash!=='#vocab')return;
  if(e.target.matches('select,textarea')||(e.target.matches('input')&&e.target.id!=='sp'))return;
@@ -416,7 +421,30 @@ document.addEventListener('keydown',e=>{
   if(Q&&Q.done)advance();else if(Q&&Q.type==='learn')$('#go').click();
  }else if(Q&&!Q.done&&Q.opts&&'1234'.includes(e.key)&&e.target.id!=='sp')answerMC(+e.key-1);
 });
+function renderQuizSide(){
+ const W=S.quiz.w||{},t=today(),D=S.quiz.days||{},T=S.quiz.type||{};
+ let n=0,c=0,seen=0,master=0;
+ for(const k in W){const s=W[k];n+=s.c+s.w;c+=s.c;seen++;if((s.s||0)>=3)master++}
+ const pct=(a,b)=>b?Math.round(a/b*100)+'%':'—';
+ const d=D[t]||{n:0,c:0};
+ const tiles=[['總答題',n],['總正確率',pct(c,n)],['今日答題',d.n],['今日正確率',pct(d.c,d.n)],['練過的字',seen],['已掌握',master]];
+ const days=[];for(let i=6;i>=0;i--){const k=addDays(t,-i);days.push([k,D[k]||{n:0,c:0}])}
+ const mx=Math.max(1,...days.map(x=>x[1].n));
+ const ty=[['mc','選擇題'],['spell','拼字題']].map(([k,l])=>{const v=T[k]||{n:0,c:0};return `<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;gap:8px"><span class="small">${l}（${v.n} 題）</span><b class="small en">${pct(v.c,v.n)}</b></div><div class="bar"><i style="width:${v.n?v.c/v.n*100:0}%"></i></div></div>`}).join('');
+ const byId={};allCards().forEach(x=>byId[x.id]=x);
+ const weak=Object.entries(W).filter(([k,s])=>s.w>0&&byId[k]).sort((a,b)=>(b[1].w-b[1].c*.5)-(a[1].w-a[1].c*.5)).slice(0,8);
+ $('#sideQuiz').innerHTML=`<h3>隨機練習統計</h3>
+ <div class="stats">${tiles.map(([l,v])=>`<div class="stat"><span>${l}</span><b class="big" style="font-size:26px">${esc(v)}</b></div>`).join('')}</div>
+ <p class="small mute" style="margin:8px 0 0">本次練習：${quiz?quiz.right+' / '+quiz.n:'0 / 0'}　・　已掌握＝連續答對 3 次以上</p>
+ <h3 style="margin-top:18px">最近 7 天</h3>
+ ${days.map(([k,v])=>`<div style="display:grid;grid-template-columns:4.2em minmax(0,1fr) 5.5em;gap:8px;align-items:center"><span class="small en">${k.slice(5)}</span><div class="bar"><i style="width:${v.n/mx*100}%"></i></div><span class="small en" style="text-align:right">${v.n} 題 ${v.n?pct(v.c,v.n):''}</span></div>`).join('')}
+ <h3 style="margin-top:18px">題型正確率</h3>${ty}
+ <h3 style="margin-top:18px">最常錯的字</h3>
+ ${weak.length?`<div class="list" style="max-height:none">${weak.map(([k,s])=>`<div class="li"><b>${esc(byId[k].word)}</b><span class="d small mute">${esc(zh0(byId[k]))}</span><span class="tag">錯 ${s.w}・對 ${s.c}</span></div>`).join('')}</div>`:'<p class="small mute">還沒有答錯的字。</p>'}
+ <p class="small mute" style="margin-top:12px">常錯的字會更常出現在隨機練習裡，連續答對後就會減少出現。</p>`;
+}
 function renderSide(){
+ const qm=vmode==='quiz';$('#sideQuiz').hidden=!qm;$('#sideDaily').hidden=qm;if(qm){renderQuizSide();return}
  const t=today(),c=S.srs.cards,ids=Object.keys(c);
  const learned=ids.length,mast=ids.filter(i=>c[i].i>=21).length,d=(S.log.days[t]||{});
  $('#todayStats').innerHTML=[['待背',queue.length],['今日已答',d.v||0],['已學',learned],['熟練',mast]].map(([l,n])=>`<div class="stat"><span>${l}</span><b class="big" style="font-size:28px">${n}</b></div>`).join('');
