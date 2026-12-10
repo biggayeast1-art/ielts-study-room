@@ -65,6 +65,7 @@ h3{font-size:17px;margin:0 0 8px}
 .pzh{font:500 clamp(22px,3vw,30px)/1.35 "Noto Sans TC",sans-serif;margin:14px 0 6px}
 .card .word{margin:10px 0 6px}
 .card .opts{margin-top:18px}
+.tr{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--mute);margin:4px 0 0 32px}
 .num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;background:var(--panel);font:700 13px Archivo,sans-serif;margin-inline-end:8px;color:var(--mute)}
 .hint{font-size:22px;letter-spacing:.06em;margin:14px 0 10px;overflow-wrap:anywhere}
 .spell{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
@@ -313,7 +314,7 @@ function makeQ(c,type){
  if(type==='mc-ez'||type==='mc-ze'||type==='para'){q.opts=shuffle([c].concat(distract(c,3,type==='para')));q.ans=q.opts.indexOf(c)}
  return q;
 }
-const defOf=c=>((c.en||[])[0]||'').replace(/^[a-z]+\.\s*/,'');
+const defOf=c=>c.def||((c.en||[])[0]||'').replace(/^(n|v|a|s|r|adj|adv)\.?\s+/,'');
 function typeFor(c,inQuiz){
  const s=S.srs.cards[c.id];
  const canSpell=c.word.length>=4,canPara=!!defOf(c);
@@ -337,13 +338,13 @@ function renderCard(){
 function drawQ(box,meta){
  const q=Q,c=q.c;let body='';
  const spk=`<button class="spk" id="say" aria-label="發音">${SPK}</button>`;
- const info=`<div class="ph"><span class="en">/${esc(c.phonetic)}/</span>${spk}</div>${(c.zh||[]).map(z=>`<p class="zh">${esc(z)}</p>`).join('')}${(c.en||[]).slice(0,2).map(e=>`<p class="def en">${esc(e)}</p>`).join('')}`;
+ const info=`<div class="ph"><span class="en">/${esc(c.phonetic)}/</span>${spk}</div>${(c.zh||[]).map(z=>`<p class="zh">${esc(z)}</p>`).join('')}${c.def?`<p class="def en">${esc(c.def)}</p><p class="def">${esc(c.def_zh||'')}</p>`:(c.en||[]).slice(0,2).map(e=>`<p class="def en">${esc(e)}</p>`).join('')}`;
  if(q.type==='learn'){
   body=`<p class="qlab">新單字，先認識它</p><div class="word en">${esc(c.word)}</div>${info}
   <div class="acts1"><button class="btn main" id="go">記住了，考我 <small>Enter</small></button></div>`;
  }else if(q.type==='para'){
   body=`<p class="qlab">選出意思相同的英文說法（雅思同義改寫）</p><div class="word en">${esc(c.word)}</div><div class="ph">${spk}</div>
-  <div class="opts" id="opts">${q.opts.map((o,i)=>`<button class="opt${q.done?(i===q.ans?' ok':i===q.pick?' no':''):''}" data-i="${i}" ${q.done?'disabled':''}><span class="num">${i+1}</span> <span class="en">${esc(defOf(o))}</span>${q.done&&i!==q.ans?` <span class="small mute">（這是 <b class="en">${esc(o.word)}</b>）</span>`:''}</button>`).join('')}</div>`;
+  <div class="opts" id="opts">${q.opts.map((o,i)=>`<button class="opt${q.done?(i===q.ans?' ok':i===q.pick?' no':''):''}" data-i="${i}" ${q.done?'disabled':''}><span class="num">${i+1}</span> <span class="en">${esc(defOf(o))}</span>${q.done?`<span class="tr">${o.def_zh?esc(o.def_zh):esc(zh0(o))}${i!==q.ans?`（這是 <b class="en">${esc(o.word)}</b>）`:''}</span>`:''}</button>`).join('')}</div>`;
  }else if(q.type==='mc-ez'||q.type==='mc-ze'){
   const ez=q.type==='mc-ez';
   body=`<p class="qlab">${ez?'選出正確的中文意思':'選出對應的英文單字'}</p>
@@ -351,7 +352,7 @@ function drawQ(box,meta){
   <div class="opts" id="opts">${q.opts.map((o,i)=>`<button class="opt${q.done?(i===q.ans?' ok':i===q.pick?' no':''):''}" data-i="${i}" ${q.done?'disabled':''}><span class="num">${i+1}</span> ${ez?esc(zh0(o)):`<span class="en">${esc(o.word)}</span>`}${q.done&&i!==q.ans?` <span class="small mute">（${ez?`<b class="en">${esc(o.word)}</b>`:esc(zh0(o))}）</span>`:''}</button>`).join('')}</div>`;
  }else{
   const w=c.word,shown=w.slice(0,1+q.hints);
-  body=`<p class="qlab">拼出這個單字</p><p class="pzh">${esc(zh0(c))}</p>${(c.en||[])[0]?`<p class="def en">${esc(c.en[0])}</p>`:''}
+  body=`<p class="qlab">拼出這個單字</p><p class="pzh">${esc(zh0(c))}</p>${defOf(c)?`<p class="def en">${esc(defOf(c))}</p>`:''}
   <div class="ph"><span class="small mute">聽發音</span>${spk}</div>
   <p class="hint en" aria-label="提示">${[...w].map((ch,i)=>i<shown.length||q.done?esc(ch):'_').join(' ')}　<span class="small mute">（${w.length} 個字母）</span></p>
   <div class="spell"><input id="sp" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="輸入拼字" value="${esc(q.typed||'')}" ${q.done?'disabled':''}><button class="btn" id="hintb" ${q.done||q.hints>=w.length-2?'disabled':''}>提示</button><button class="btn main" id="chk" ${q.done?'disabled':''} style="grid-column:auto">送出</button></div>`;
