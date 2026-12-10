@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>雅思英文練習室</title>
-<meta name="claude:search" content="A personal English study site for IELTS and TOEIC: vocabulary flashcards with spaced repetition, grammar multiple-choice drills with explanations, and academic reading passages with tap-to-look-up words and True/False/Not Given questions. Progress, streaks and accuracy are tracked. Calm low-glare paper colours with a slate-blue header, soft amber highlights and an optional night mode; Traditional Chinese interface.">
+<meta name="claude:search" content="A personal English study site for IELTS and TOEIC: vocabulary practice with spaced repetition, multiple-choice and spelling quizzes plus a random quiz mode, grammar multiple-choice drills with explanations, and academic reading passages with tap-to-look-up words and True/False/Not Given questions. Progress, streaks and accuracy are tracked. Calm low-glare paper colours with a slate-blue header, soft amber highlights and an optional night mode; Traditional Chinese interface.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -55,11 +55,31 @@ h3{font-size:17px;margin:0 0 8px}
 .acts{margin-top:auto;padding-top:24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .btn{min-height:48px;border-radius:12px;border:1.5px solid var(--edge);background:var(--bg);font-weight:700;padding:6px 10px}
 .btn small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.btn.main small{color:inherit;opacity:.85}
 .btn.main{background:var(--blue);color:var(--bg);border-color:var(--blue);grid-column:1/-1}
 .btn.g0{border-color:var(--bad)}
 .btn.g3{border-color:var(--ok)}
 .btn:hover{background:var(--panel)}
 .btn.main:hover{background:color-mix(in srgb,var(--blue) 85%,var(--ink));border-color:transparent}
+.qlab{font-size:14px;color:var(--blue);font-weight:700;margin:18px 0 0}
+.pzh{font:500 clamp(22px,3vw,30px)/1.35 "Noto Sans TC",sans-serif;margin:14px 0 6px}
+.card .word{margin:10px 0 6px}
+.card .opts{margin-top:18px}
+.num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;background:var(--panel);font:700 13px Archivo,sans-serif;margin-inline-end:8px;color:var(--mute)}
+.hint{font-size:22px;letter-spacing:.06em;margin:14px 0 10px;overflow-wrap:anywhere}
+.spell{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
+.spell input{font-size:22px;padding:10px 14px;border:1.5px solid var(--edge);border-radius:12px;background:var(--bg);color:var(--ink);min-height:52px;letter-spacing:.04em}
+.spell .btn{padding:0 16px}
+.fb{margin-top:18px;padding:16px;border-radius:14px;border:1.5px solid var(--edge);background:var(--panel)}
+.fb.good{border-color:var(--ok)}.fb.good .res{color:var(--ok)}
+.fb.near{border-color:#c9a23a}.fb.near .res{color:#9a7a1f}
+:root[data-mode=night] .fb.near .res{color:#e0c26a}
+.fb.bad{border-color:var(--bad)}.fb.bad .res{color:var(--bad)}
+.fb .zh{font-size:17px}
+.acts1{margin-top:auto;padding-top:22px}
+.acts1 .btn{width:100%}
+.pill:disabled{opacity:.45;cursor:default}
+@media(max-width:600px){.spell{grid-template-columns:minmax(0,1fr) auto}.spell #chk{grid-column:1/-1}}
 .kbd{font-size:13px;color:var(--mute);margin-top:10px;text-align:center}
 .big{font:800 40px/1 Archivo,sans-serif}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:12px}
@@ -137,12 +157,12 @@ input[type=search]{width:100%}
 <main>
  <section class="view" id="v-vocab">
   <div class="grid">
-   <div id="cardbox"><div class="card"><p class="mute">載入單字中…</p></div></div>
+   <div><div class="pills" id="vmode"><button class="pill on" data-m="daily">每日進度</button><button class="pill" data-m="quiz">隨機小考</button></div><div id="cardbox"><div class="card"><p class="mute">載入單字中…</p></div></div></div>
    <div class="panel">
     <h3>今天的單字</h3>
     <div class="stats" id="todayStats"></div>
     <label class="set" for="newPer">每天新字 <select id="newPer"><option>10</option><option>15</option><option>20</option><option>30</option><option>40</option></select> 個</label>
-    <p class="small mute">採用間隔複習：答「記得」的字會隔越來越久才再出現，「忘記」的字當天會再考一次。熟練＝複習間隔達 21 天以上。</p>
+    <p class="small mute">每日進度採用間隔複習：新字先認識再考選擇題，熟悉後改考拼字。系統依你答對與否自動安排下次複習，答錯的字當天會再考一次。熟練＝複習間隔達 21 天以上。</p>
     <h3 style="margin-top:18px">單字表</h3>
     <input type="search" id="q" placeholder="搜尋英文或中文" aria-label="搜尋單字">
     <div class="list" id="wlist"></div>
@@ -236,7 +256,7 @@ function bump(f,n=1){const d=today();const L=S.log.days;L[d]=L[d]||{v:0,n:0,g:0,
 function streak(){let n=0,d=today();const L=S.log.days;const act=x=>L[x]&&(L[x].v+L[x].g+L[x].r)>0;if(!act(d))d=addDays(d,-1);while(act(d)){n++;d=addDays(d,-1)}return n}
 
 /* ---------- vocab + SRS ---------- */
-let V=[],queue=[],cur=null,shown=false;
+let V=[],queue=[],cur=null;
 const byId={};
 function allCards(){const mine=Object.values(S.mine.words).map(w=>({id:'m:'+w.b,word:w.b,phonetic:w.p,zh:w.z,en:[],tags:['閱讀加入'],mine:true}));return V.concat(mine)}
 function next(c,g){
@@ -255,44 +275,148 @@ function buildQueue(){
  const fresh=cards.filter(c=>!S.srs.cards[c.id]);
  const newMine=fresh.filter(c=>c.mine),newV=fresh.filter(c=>!c.mine);
  queue=due.concat(newMine.concat(newV).slice(0,left));
+ if(vmode==='daily')Q=null;
+}
+/* ---- question engine: multiple choice (EN→ZH, ZH→EN) and spelling ---- */
+let vmode='daily',Q=null,quiz=null,qsize=10,qscope='learned';
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const posOf=z=>((z||'').match(/^([a-z]+)\./)||[])[1]||'';
+const zh0=c=>(c.zh||[''])[0]||'';
+function lev(a,b){const m=a.length,n=b.length;let p=Array.from({length:n+1},(_,j)=>j);for(let i=1;i<=m;i++){const q=[i];for(let j=1;j<=n;j++)q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=q}return p[n]}
+function distract(c,k){
+ const pool=allCards().filter(x=>x.word!==c.word&&zh0(x)&&zh0(x)!==zh0(c));
+ const same=shuffle(pool.filter(x=>posOf(zh0(x))===posOf(zh0(c))));
+ const pick=[],seen=new Set([zh0(c)]);
+ for(const x of same.concat(shuffle(pool.slice()))){if(pick.length>=k)break;if(!seen.has(zh0(x))){seen.add(zh0(x));pick.push(x)}}
+ return pick;
+}
+function makeQ(c,type){
+ const q={c,type,done:false,hints:0,ok:null};
+ if(type==='mc-ez'||type==='mc-ze'){q.opts=shuffle([c].concat(distract(c,3)));q.ans=q.opts.indexOf(c)}
+ return q;
+}
+function typeFor(c,inQuiz){
+ const s=S.srs.cards[c.id];
+ const canSpell=c.word.length>=4;
+ if(inQuiz){const r=Math.random();return canSpell&&r<.4?'spell':r<.7?'mc-ez':'mc-ze'}
+ if(!s)return 'learn';
+ if(s.r>=2&&canSpell)return Math.random()<.75?'spell':'mc-ze';
+ return Math.random()<.5?'mc-ez':'mc-ze';
 }
 function renderCard(){
- cur=queue[0];shown=false;const box=$('#cardbox');
- if(!V.length){return}
- if(!cur){box.innerHTML='<div class="card"><div class="empty"><div class="big">今天完成了</div><p class="mute">複習和新字都背完了，明天再來。想多背一點可以在右邊調高每天新字數量。</p><button class="btn" id="more" style="margin-top:8px;padding:0 18px">再加 10 個新字</button></div></div>';$('#more').onclick=()=>{S.settings.newPer=(+S.settings.newPer||15)+10;save('settings');$('#newPer').value=String(S.settings.newPer);refresh()};return}
- const st=S.srs.cards[cur.id];const isNew=!st;
- const pv=[0,1,2,3].map(g=>ivl(next(cur,g).i));
- box.innerHTML=`<div class="card" id="card">
-  <div class="meta"><span>${isNew?'新字':'複習'}${cur.mine?'・從閱讀加入':''}</span><span>剩 ${queue.length} 張</span></div>
-  <div class="word en">${esc(cur.word)}</div>
-  <div class="ph"><span class="en">/${esc(cur.phonetic)}/</span><button class="spk" id="say" aria-label="發音">${SPK}</button></div>
-  <div class="ans" id="ans">${(cur.zh||[]).map(z=>`<p class="zh">${esc(z)}</p>`).join('')}${(cur.en||[]).slice(0,2).map(e=>`<p class="def en">${esc(e)}</p>`).join('')}</div>
-  <div class="acts" id="acts"><button class="btn main" id="flip">先想想意思，再看答案 <small>空白鍵</small></button></div>
- </div><div class="kbd">鍵盤：空白鍵看答案，1 到 4 評分</div>`;
- $('#say').onclick=()=>say(cur.word);
- $('#flip').onclick=flip;
- $('#acts').dataset.pv=JSON.stringify(pv);
+ const box=$('#cardbox');
+ document.querySelectorAll('#vmode .pill').forEach(b=>b.classList.toggle('on',b.dataset.m===vmode));
+ if(!V.length)return;
+ if(vmode==='quiz')return renderQuiz();
+ cur=queue[0];
+ if(!cur){Q=null;box.innerHTML='<div class="card"><div class="empty"><div class="big">今天完成了</div><p class="mute">今天的複習和新字都完成了。想多練可以切到「隨機小考」，或再加一些新字。</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px"><button class="btn" id="more" style="padding:0 18px">再加 10 個新字</button><button class="btn main" id="toquiz" style="padding:0 18px;grid-column:auto">去隨機小考</button></div></div></div>';$('#more').onclick=()=>{S.settings.newPer=(+S.settings.newPer||15)+10;save('settings');$('#newPer').value=String(S.settings.newPer);refresh()};$('#toquiz').onclick=()=>{vmode='quiz';renderCard()};return}
+ if(!Q||Q.c!==cur)Q=makeQ(cur,typeFor(cur,false));
+ const isNew=!S.srs.cards[cur.id];
+ drawQ(box,`<span>${isNew?'新字':'複習'}${cur.mine?'・從閱讀加入':''}</span><span>今天還剩 ${queue.length} 個</span>`);
 }
-function flip(){
- if(!cur||shown)return;shown=true;$('#card').classList.add('flip');$('#ans').classList.add('on');
- const pv=JSON.parse($('#acts').dataset.pv);const L=['忘記','模糊','記得','很熟'];
- $('#acts').innerHTML=L.map((l,g)=>`<button class="btn g${g}" data-g="${g}">${l}<small>${pv[g]}</small></button>`).join('');
- $('#acts').querySelectorAll('button').forEach(b=>b.onclick=()=>grade(+b.dataset.g));
+function drawQ(box,meta){
+ const q=Q,c=q.c;let body='';
+ const spk=`<button class="spk" id="say" aria-label="發音">${SPK}</button>`;
+ const info=`<div class="ph"><span class="en">/${esc(c.phonetic)}/</span>${spk}</div>${(c.zh||[]).map(z=>`<p class="zh">${esc(z)}</p>`).join('')}${(c.en||[]).slice(0,2).map(e=>`<p class="def en">${esc(e)}</p>`).join('')}`;
+ if(q.type==='learn'){
+  body=`<p class="qlab">新單字，先認識它</p><div class="word en">${esc(c.word)}</div>${info}
+  <div class="acts1"><button class="btn main" id="go">記住了，考我 <small>Enter</small></button></div>`;
+ }else if(q.type==='mc-ez'||q.type==='mc-ze'){
+  const ez=q.type==='mc-ez';
+  body=`<p class="qlab">${ez?'選出正確的中文意思':'選出對應的英文單字'}</p>
+  ${ez?`<div class="word en">${esc(c.word)}</div><div class="ph">${spk}</div>`:`<p class="pzh">${esc(zh0(c))}</p>`}
+  <div class="opts" id="opts">${q.opts.map((o,i)=>`<button class="opt${q.done?(i===q.ans?' ok':i===q.pick?' no':''):''}" data-i="${i}" ${q.done?'disabled':''}><span class="num">${i+1}</span> ${ez?esc(zh0(o)):`<span class="en">${esc(o.word)}</span>`}</button>`).join('')}</div>`;
+ }else{
+  const w=c.word,shown=w.slice(0,1+q.hints);
+  body=`<p class="qlab">拼出這個單字</p><p class="pzh">${esc(zh0(c))}</p>${(c.en||[])[0]?`<p class="def en">${esc(c.en[0])}</p>`:''}
+  <div class="ph"><span class="small mute">聽發音</span>${spk}</div>
+  <p class="hint en" aria-label="提示">${[...w].map((ch,i)=>i<shown.length||q.done?esc(ch):'_').join(' ')}　<span class="small mute">（${w.length} 個字母）</span></p>
+  <div class="spell"><input id="sp" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="輸入拼字" value="${esc(q.typed||'')}" ${q.done?'disabled':''}><button class="btn" id="hintb" ${q.done||q.hints>=w.length-2?'disabled':''}>提示</button><button class="btn main" id="chk" ${q.done?'disabled':''} style="grid-column:auto">送出</button></div>`;
+ }
+ let fb='';
+ if(q.done&&q.type!=='learn'){
+  const msg=q.ok===true?'答對了':q.ok==='near'?'差一點，拼字有一個字母不對':'答錯了';
+  fb=`<div class="fb ${q.ok===true?'good':q.ok==='near'?'near':'bad'}"><p class="res" style="margin:0 0 6px">${msg}${q.type==='spell'&&q.ok!==true&&q.typed?`：你寫 <span class="en">${esc(q.typed)}</span>`:''}</p>
+  <div class="en" style="font:800 28px/1.1 Archivo,sans-serif">${esc(c.word)}</div>${info.replace('id="say"','id="say2"')}
+  ${q.next?`<p class="small mute" style="margin:6px 0 0">${esc(q.next)}</p>`:''}
+  <button class="btn main" id="nx" style="width:100%;margin-top:12px">下一題 <small>Enter</small></button></div>`;
+ }
+ box.innerHTML=`<div class="card" id="card"><div class="meta">${meta}</div>${body}${fb}</div><div class="kbd">鍵盤：選擇題按 1 到 4，拼字題按 Enter 送出，答完按 Enter 下一題</div>`;
+ const sp=()=>say(c.word);
+ if($('#say'))$('#say').onclick=sp;if($('#say2'))$('#say2').onclick=sp;
+ if($('#go'))$('#go').onclick=()=>{Q=makeQ(c,'mc-ez');Q.fromLearn=true;renderCard()};
+ box.querySelectorAll('#opts .opt').forEach(b=>b.onclick=()=>answerMC(+b.dataset.i));
+ if($('#sp')&&!q.done){const inp=$('#sp');inp.oninput=()=>{q.typed=inp.value};setTimeout(()=>{try{inp.focus({preventScroll:true})}catch(e){}},0);
+  $('#hintb').onclick=()=>{q.hints++;q.typed=inp.value;renderCard()};$('#chk').onclick=answerSpell}
+ if($('#nx')){$('#nx').onclick=advance;setTimeout(()=>{try{$('#nx').focus({preventScroll:true})}catch(e){}},0)}
 }
-function grade(g){
- if(!cur||!shown)return;
- const wasNew=!S.srs.cards[cur.id];
- S.srs.cards[cur.id]=next(cur,g);save('srs');
- bump('v');if(wasNew)bump('n');
- queue.shift();
- if(g===0)queue.splice(Math.min(3,queue.length),0,cur);
+function answerMC(i){if(!Q||Q.done)return;Q.pick=i;finish(i===Q.ans)}
+function answerSpell(){
+ if(!Q||Q.done)return;const t=($('#sp').value||'').trim().toLowerCase();if(!t)return;Q.typed=t;
+ const w=Q.c.word.toLowerCase();
+ finish(t===w?true:(w.length>4&&lev(t,w)===1)?'near':false);
+}
+function finish(ok){
+ const q=Q;q.done=true;q.ok=ok;const c=q.c;
+ if(vmode==='daily'){
+  const s=S.srs.cards[c.id];
+  let g=ok===true?(q.type==='spell'?(q.hints?1:(s&&s.r>=3?3:2)):2):ok==='near'?1:0;
+  if(q.fromLearn&&ok===true)g=2;
+  const wasNew=!s;const ns=next(c,g);S.srs.cards[c.id]=ns;save('srs');bump('v');if(wasNew)bump('n');
+  q.next=g===0?'等一下會再考一次這個字':'下次複習：'+ivl(ns.i);q.g=g;
+ }else{
+  quiz.n++;if(ok===true)quiz.right++;else quiz.wrong.push(c);
+  const s=S.srs.cards[c.id];
+  if(s&&ok!==true){s.d=today();s.e=Math.max(1.3,s.e-.1);save('srs');q.next='已排進今天的每日複習'}
+  bump('v');
+ }
  renderCard();renderSide();renderChips();
 }
+function advance(){
+ if(vmode==='daily'){const c=queue.shift();if(Q&&Q.g===0)queue.splice(Math.min(3,queue.length),0,c);Q=null}
+ else{quiz.i++;Q=null}
+ renderCard();
+}
+function quizPool(scope){
+ const all=allCards(),c=S.srs.cards;
+ if(scope==='learned')return all.filter(x=>c[x.id]);
+ if(scope==='mine')return all.filter(x=>x.mine);
+ if(scope==='weak')return all.filter(x=>c[x.id]&&(c[x.id].l>0||c[x.id].e<2.3));
+ return all;
+}
+function renderQuiz(){
+ const box=$('#cardbox');
+ if(!quiz||quiz.end){
+  const counts={learned:quizPool('learned').length,all:quizPool('all').length,mine:quizPool('mine').length,weak:quizPool('weak').length};
+  if(counts[qscope]<4)qscope='all';
+  const res=quiz&&quiz.end?`<div class="fb ${quiz.right===quiz.n?'good':'near'}" style="margin:0 0 18px"><p style="margin:0" class="small mute">上一輪結果</p><div class="big">${quiz.right} / ${quiz.n}</div>${quiz.wrong.length?`<p class="small" style="margin:8px 0 0">答錯的字：${quiz.wrong.map(w=>`<b class="en">${esc(w.word)}</b> ${esc(zh0(w))}`).join('、')}</p>`:'<p style="margin:8px 0 0">全對，太厲害了！</p>'}</div>`:'';
+  const sc=[['learned','學過的字'],['weak','常錯的字'],['mine','閱讀加入的'],['all','全部單字']];
+  box.innerHTML=`<div class="card"><p class="qlab">隨機小考</p><h2 style="margin:0 0 6px">隨時抽幾個字考自己</h2><p class="mute small" style="margin:0 0 16px">選擇題和拼字題混合出題。答錯的字如果已經學過，會自動排進今天的每日複習。</p>${res}
+  <p class="small" style="margin:0 0 6px">題數</p><div class="pills" id="qn">${[5,10,20].map(n=>`<button class="pill${qsize===n?' on':''}" data-n="${n}">${n} 題</button>`).join('')}</div>
+  <p class="small" style="margin:0 0 6px">範圍</p><div class="pills" id="qs">${sc.map(([k,l])=>`<button class="pill${qscope===k?' on':''}" data-s="${k}" ${counts[k]<4?'disabled':''}>${l} ${counts[k]}</button>`).join('')}</div>
+  <div class="acts1"><button class="btn main" id="qstart">${quiz&&quiz.end&&quiz.wrong.length?'開始新的一輪':'開始考試'} <small>Enter</small></button>${quiz&&quiz.end&&quiz.wrong.length?'<button class="btn" id="qwrong" style="margin-top:8px;width:100%">只重考答錯的字</button>':''}</div></div>`;
+  box.querySelectorAll('#qn .pill').forEach(b=>b.onclick=()=>{qsize=+b.dataset.n;renderQuiz()});
+  box.querySelectorAll('#qs .pill').forEach(b=>b.onclick=()=>{if(!b.disabled){qscope=b.dataset.s;renderQuiz()}});
+  $('#qstart').onclick=()=>startQuiz(shuffle(quizPool(qscope).slice()).slice(0,qsize));
+  if($('#qwrong'))$('#qwrong').onclick=()=>startQuiz(shuffle(quiz.wrong.slice()));
+  return;
+ }
+ if(quiz.i>=quiz.list.length){quiz.end=true;Q=null;return renderQuiz()}
+ const c=quiz.list[quiz.i];
+ if(!Q||Q.c!==c)Q=makeQ(c,typeFor(c,true));
+ drawQ(box,`<span>隨機小考・第 ${quiz.i+1} / ${quiz.list.length} 題</span><span>答對 ${quiz.right}</span>`);
+}
+function startQuiz(list){quiz={list,i:0,n:0,right:0,wrong:[],end:false};Q=null;renderQuiz()}
+document.querySelectorAll('#vmode .pill').forEach(b=>b.onclick=()=>{vmode=b.dataset.m;if(vmode==='daily')Q=null;else if(!quiz||quiz.i>=quiz.list.length)Q=null;renderCard()});
 document.addEventListener('keydown',e=>{
  if(location.hash&&location.hash!=='#vocab')return;
- if(e.target.matches('input,select,textarea'))return;
- if(e.code==='Space'){e.preventDefault();flip()}
- else if(shown&&'1234'.includes(e.key))grade(+e.key-1);
+ if(e.target.matches('select,textarea')||(e.target.matches('input')&&e.target.id!=='sp'))return;
+ if(e.key==='Enter'){
+  if(e.target.id==='sp'){e.preventDefault();answerSpell();return}
+  if(e.target.tagName==='BUTTON'&&e.target.id!=='nx')return;
+  e.preventDefault();
+  if(Q&&Q.done)advance();else if(Q&&Q.type==='learn')$('#go').click();else if(vmode==='quiz'&&(!quiz||quiz.end))$('#qstart').click();
+ }else if(Q&&!Q.done&&Q.opts&&'1234'.includes(e.key)&&e.target.id!=='sp')answerMC(+e.key-1);
 });
 function renderSide(){
  const t=today(),c=S.srs.cards,ids=Object.keys(c);
