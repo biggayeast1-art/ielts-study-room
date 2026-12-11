@@ -1,0 +1,827 @@
+{
+ "source": "Original items written for this project at IELTS band 7 level (C1).",
+ "level": "C1",
+ "topics": [
+  {
+   "id": "inversion",
+   "name": "倒裝句（Not only / Rarely / Had I…）",
+   "level": "C1"
+  },
+  {
+   "id": "participle",
+   "name": "分詞構句與簡化子句",
+   "level": "C1"
+  },
+  {
+   "id": "advcond",
+   "name": "進階假設語氣（混合條件、wish）",
+   "level": "C1"
+  },
+  {
+   "id": "cleft",
+   "name": "強調句與名詞子句（It is … that / What …）",
+   "level": "C1"
+  },
+  {
+   "id": "concession",
+   "name": "讓步與對比（although / despite / whereas）",
+   "level": "C1"
+  },
+  {
+   "id": "nominal",
+   "name": "名詞化與學術搭配",
+   "level": "C1"
+  },
+  {
+   "id": "hedging",
+   "name": "學術語氣與緩和說法",
+   "level": "C1"
+  }
+ ],
+ "questions": [
+  {
+   "id": 82,
+   "topic": "inversion",
+   "q": "Not only ___ the cost of living, but it has also reduced job security.",
+   "options": [
+    "has the policy increased",
+    "the policy has increased",
+    "did the policy increased",
+    "the policy increased"
+   ],
+   "answer": 0,
+   "explain": "Not only 放句首要倒裝：助動詞 has 移到主詞 the policy 前面。",
+   "level": "C1"
+  },
+  {
+   "id": 83,
+   "topic": "inversion",
+   "q": "Rarely ___ such a rapid change in public opinion.",
+   "options": [
+    "have we seen",
+    "we have seen",
+    "we saw",
+    "seen we have"
+   ],
+   "answer": 0,
+   "explain": "否定副詞 Rarely 放句首，後面用疑問句語序：have we seen。",
+   "level": "C1"
+  },
+  {
+   "id": 84,
+   "topic": "inversion",
+   "q": "Only after the results were published ___ the scale of the problem.",
+   "options": [
+    "did the public realise",
+    "the public realised",
+    "the public did realise",
+    "realised the public"
+   ],
+   "answer": 0,
+   "explain": "Only after + 子句 放句首，倒裝發生在主要子句：did the public realise。",
+   "level": "C1"
+  },
+  {
+   "id": 85,
+   "topic": "inversion",
+   "q": "___ the government acted sooner, the crisis might have been avoided.",
+   "options": [
+    "Had",
+    "If had",
+    "Should",
+    "Were"
+   ],
+   "answer": 0,
+   "explain": "Had the government acted sooner＝If the government had acted sooner，第三類條件句省略 if 的倒裝。",
+   "level": "C1"
+  },
+  {
+   "id": 86,
+   "topic": "inversion",
+   "q": "___ you require further information, please contact the admissions office.",
+   "options": [
+    "Should",
+    "Would",
+    "Had",
+    "Were"
+   ],
+   "answer": 0,
+   "explain": "Should you require＝If you require，正式書信常用的倒裝條件句。",
+   "level": "C1"
+  },
+  {
+   "id": 87,
+   "topic": "inversion",
+   "q": "No sooner had the new rules been introduced ___ companies began to find ways around them.",
+   "options": [
+    "than",
+    "when",
+    "then",
+    "that"
+   ],
+   "answer": 0,
+   "explain": "固定搭配：No sooner had … than …（一……就……）。",
+   "level": "C1"
+  },
+  {
+   "id": 88,
+   "topic": "inversion",
+   "q": "Hardly ___ the meeting started when the fire alarm went off.",
+   "options": [
+    "had",
+    "has",
+    "did",
+    "was"
+   ],
+   "answer": 0,
+   "explain": "Hardly had + 主詞 + p.p. … when …：剛……就……，用過去完成式倒裝。",
+   "level": "C1"
+  },
+  {
+   "id": 89,
+   "topic": "inversion",
+   "q": "Under no circumstances ___ students allowed to use their phones during the exam.",
+   "options": [
+    "are",
+    "they are",
+    "is",
+    "do"
+   ],
+   "answer": 0,
+   "explain": "Under no circumstances 是否定語放句首，be 動詞移到主詞前：are students allowed。",
+   "level": "C1"
+  },
+  {
+   "id": 90,
+   "topic": "participle",
+   "q": "___ in 1889, the Eiffel Tower was originally intended to be temporary.",
+   "options": [
+    "Built",
+    "Building",
+    "Having built",
+    "To build"
+   ],
+   "answer": 0,
+   "explain": "鐵塔是「被建造」的，用過去分詞 Built 表被動。",
+   "level": "C1"
+  },
+  {
+   "id": 91,
+   "topic": "participle",
+   "q": "___ the data carefully, the researchers concluded that the effect was small.",
+   "options": [
+    "Having analysed",
+    "Analysed",
+    "Having been analysed",
+    "To analyse"
+   ],
+   "answer": 0,
+   "explain": "研究者先分析、再下結論，且是主動做分析，用 Having analysed（完成式分詞）。",
+   "level": "C1"
+  },
+  {
+   "id": 92,
+   "topic": "participle",
+   "q": "The number of people ___ in rural areas has fallen steadily.",
+   "options": [
+    "living",
+    "lived",
+    "who living",
+    "are living"
+   ],
+   "answer": 0,
+   "explain": "簡化的關係子句：people who live → people living（主動用現在分詞）。",
+   "level": "C1"
+  },
+  {
+   "id": 93,
+   "topic": "participle",
+   "q": "Most of the goods ___ in the factory are exported to Europe.",
+   "options": [
+    "produced",
+    "producing",
+    "are produced",
+    "which producing"
+   ],
+   "answer": 0,
+   "explain": "goods 是被生產的：goods which are produced → goods produced。",
+   "level": "C1"
+  },
+  {
+   "id": 94,
+   "topic": "participle",
+   "q": "___ by the high cost of housing, many young people continue to live with their parents.",
+   "options": [
+    "Discouraged",
+    "Discouraging",
+    "Having discouraged",
+    "Discourage"
+   ],
+   "answer": 0,
+   "explain": "年輕人是「被」高房價勸退的，用過去分詞 Discouraged。",
+   "level": "C1"
+  },
+  {
+   "id": 95,
+   "topic": "participle",
+   "q": "Prices rose sharply in 2020, ___ a ten-year high.",
+   "options": [
+    "reaching",
+    "reached",
+    "and reaching to",
+    "to reached"
+   ],
+   "answer": 0,
+   "explain": "分詞片語表示前句帶來的結果：…, reaching a ten-year high。圖表寫作很常用。",
+   "level": "C1"
+  },
+  {
+   "id": 96,
+   "topic": "participle",
+   "q": "___ that the deadline was approaching, the team worked through the weekend.",
+   "options": [
+    "Knowing",
+    "Known",
+    "Having known of",
+    "To know"
+   ],
+   "answer": 0,
+   "explain": "團隊「知道」期限快到，主動、同時發生，用現在分詞 Knowing。",
+   "level": "C1"
+  },
+  {
+   "id": 97,
+   "topic": "participle",
+   "q": "Not ___ what to do, the students asked their teacher for advice.",
+   "options": [
+    "knowing",
+    "known",
+    "having been known",
+    "to know"
+   ],
+   "answer": 0,
+   "explain": "分詞構句的否定把 not 放在分詞前：Not knowing …。",
+   "level": "C1"
+  },
+  {
+   "id": 98,
+   "topic": "advcond",
+   "q": "If I had studied harder at school, I ___ a better job now.",
+   "options": [
+    "would have",
+    "would have had",
+    "will have",
+    "had"
+   ],
+   "answer": 0,
+   "explain": "混合條件句：過去的假設（had studied）影響現在的結果（now），主要子句用 would + 原形。",
+   "level": "C1"
+  },
+  {
+   "id": 99,
+   "topic": "advcond",
+   "q": "If she weren't so afraid of flying, she ___ to Australia last summer.",
+   "options": [
+    "would have gone",
+    "would go",
+    "will go",
+    "went"
+   ],
+   "answer": 0,
+   "explain": "混合條件句：現在的性格（weren't afraid）影響過去的結果（last summer），用 would have + p.p.。",
+   "level": "C1"
+  },
+  {
+   "id": 100,
+   "topic": "advcond",
+   "q": "Many residents wish the council ___ more trees in the city centre.",
+   "options": [
+    "would plant",
+    "plants",
+    "will plant",
+    "has planted"
+   ],
+   "answer": 0,
+   "explain": "wish + would 表示希望別人（將來）改變做法，常帶抱怨語氣。",
+   "level": "C1"
+  },
+  {
+   "id": 101,
+   "topic": "advcond",
+   "q": "I wish I ___ the chance to study abroad when I was younger.",
+   "options": [
+    "had had",
+    "have had",
+    "would have",
+    "had"
+   ],
+   "answer": 0,
+   "explain": "對過去的遺憾用 wish + 過去完成式：had had。",
+   "level": "C1"
+  },
+  {
+   "id": 102,
+   "topic": "advcond",
+   "q": "It is essential that every applicant ___ the form before the deadline.",
+   "options": [
+    "submit",
+    "submits",
+    "submitted",
+    "will submit"
+   ],
+   "answer": 0,
+   "explain": "It is essential / vital that … 後面的子句用原形動詞（假設語氣），不加 s。",
+   "level": "C1"
+  },
+  {
+   "id": 103,
+   "topic": "advcond",
+   "q": "The committee recommended that the factory ___ closed immediately.",
+   "options": [
+    "be",
+    "is",
+    "was",
+    "will be"
+   ],
+   "answer": 0,
+   "explain": "recommend / suggest / insist that … 子句用原形：be closed。",
+   "level": "C1"
+  },
+  {
+   "id": 104,
+   "topic": "advcond",
+   "q": "It is high time the government ___ action on air pollution.",
+   "options": [
+    "took",
+    "takes",
+    "take",
+    "has taken"
+   ],
+   "answer": 0,
+   "explain": "It is (high) time + 主詞 + 過去式，表示「早該做了」。",
+   "level": "C1"
+  },
+  {
+   "id": 105,
+   "topic": "advcond",
+   "q": "___ it not for international aid, the country would be unable to rebuild.",
+   "options": [
+    "Were",
+    "Had",
+    "If",
+    "Should"
+   ],
+   "answer": 0,
+   "explain": "Were it not for …＝If it were not for …（要不是……），與現在事實相反。",
+   "level": "C1"
+  },
+  {
+   "id": 106,
+   "topic": "cleft",
+   "q": "It was not until the 1990s ___ the internet became widely available.",
+   "options": [
+    "that",
+    "when",
+    "which",
+    "then"
+   ],
+   "answer": 0,
+   "explain": "固定句型：It was not until … that …（直到……才……）。",
+   "level": "C1"
+  },
+  {
+   "id": 107,
+   "topic": "cleft",
+   "q": "It is the cost of housing, not the lack of jobs, ___ drives young people away from big cities.",
+   "options": [
+    "that",
+    "what",
+    "where",
+    "it"
+   ],
+   "answer": 0,
+   "explain": "強調句 It is … that …：被強調的是 the cost of housing。",
+   "level": "C1"
+  },
+  {
+   "id": 108,
+   "topic": "cleft",
+   "q": "___ many people do not realise is that tap water is often as safe as bottled water.",
+   "options": [
+    "What",
+    "That",
+    "Which",
+    "It"
+   ],
+   "answer": 0,
+   "explain": "What 引導名詞子句當主詞：What many people do not realise（很多人不知道的事）is …。",
+   "level": "C1"
+  },
+  {
+   "id": 109,
+   "topic": "cleft",
+   "q": "The main reason ___ online learning has grown is that it is more flexible.",
+   "options": [
+    "why",
+    "because",
+    "is that",
+    "for"
+   ],
+   "answer": 0,
+   "explain": "The reason why … is that …；不要寫成 The reason … is because …（重複）。",
+   "level": "C1"
+  },
+  {
+   "id": 110,
+   "topic": "cleft",
+   "q": "___ the policy will succeed remains to be seen.",
+   "options": [
+    "Whether",
+    "If",
+    "That if",
+    "What"
+   ],
+   "answer": 0,
+   "explain": "放在句首當主詞的「是否」只能用 Whether，不能用 If。",
+   "level": "C1"
+  },
+  {
+   "id": 111,
+   "topic": "cleft",
+   "q": "All that is needed ___ a clear plan and enough funding.",
+   "options": [
+    "is",
+    "are",
+    "be",
+    "being"
+   ],
+   "answer": 0,
+   "explain": "All that is needed 當主詞視為單數，用 is。",
+   "level": "C1"
+  },
+  {
+   "id": 112,
+   "topic": "cleft",
+   "q": "The fact ___ women live longer than men is well documented.",
+   "options": [
+    "that",
+    "which",
+    "what",
+    "of"
+   ],
+   "answer": 0,
+   "explain": "同位語子句：The fact that …（……這個事實），用 that，不用 which。",
+   "level": "C1"
+  },
+  {
+   "id": 113,
+   "topic": "cleft",
+   "q": "It is in early childhood ___ the foundations of language are laid.",
+   "options": [
+    "that",
+    "when",
+    "which",
+    "where"
+   ],
+   "answer": 0,
+   "explain": "強調句強調時間或地點時仍用 It is … that …，that 不換成 when 或 where。",
+   "level": "C1"
+  },
+  {
+   "id": 114,
+   "topic": "concession",
+   "q": "___ the heavy rain, the outdoor concert went ahead as planned.",
+   "options": [
+    "Despite",
+    "Although",
+    "Even though",
+    "However"
+   ],
+   "answer": 0,
+   "explain": "後面接名詞片語 the heavy rain，要用介系詞 Despite；Although 後面要接子句。",
+   "level": "C1"
+  },
+  {
+   "id": 115,
+   "topic": "concession",
+   "q": "___ the scheme was expensive, it was considered a success.",
+   "options": [
+    "Although",
+    "Despite",
+    "In spite of",
+    "However"
+   ],
+   "answer": 0,
+   "explain": "後面是完整子句（the scheme was expensive），用連接詞 Although。",
+   "level": "C1"
+  },
+  {
+   "id": 116,
+   "topic": "concession",
+   "q": "Some people prefer to live in the city, ___ others value the quiet of the countryside.",
+   "options": [
+    "whereas",
+    "despite",
+    "however",
+    "nevertheless"
+   ],
+   "answer": 0,
+   "explain": "連接兩個對比的子句用 whereas；however 和 nevertheless 是副詞，不能直接連接兩個子句。",
+   "level": "C1"
+  },
+  {
+   "id": 117,
+   "topic": "concession",
+   "q": "The new design is cheaper to produce. ___, it is less durable than the old one.",
+   "options": [
+    "However",
+    "Although",
+    "Despite",
+    "Whereas"
+   ],
+   "answer": 0,
+   "explain": "句號後開新句表示轉折，用副詞 However 加逗號。",
+   "level": "C1"
+  },
+  {
+   "id": 118,
+   "topic": "concession",
+   "q": "The results were encouraging, ___ limited to a small sample.",
+   "options": [
+    "albeit",
+    "despite",
+    "although of",
+    "even"
+   ],
+   "answer": 0,
+   "explain": "albeit＝although it was，後面可以直接接形容詞或片語，學術寫作常用。",
+   "level": "C1"
+  },
+  {
+   "id": 119,
+   "topic": "concession",
+   "q": "___ having lived in London for ten years, he still finds the accent difficult.",
+   "options": [
+    "Despite",
+    "Although",
+    "Even though",
+    "Nevertheless"
+   ],
+   "answer": 0,
+   "explain": "Despite 後面接名詞或動名詞（having lived）。",
+   "level": "C1"
+  },
+  {
+   "id": 120,
+   "topic": "concession",
+   "q": "Much ___ I admire her work, I cannot agree with her conclusions.",
+   "options": [
+    "as",
+    "though",
+    "so",
+    "that"
+   ],
+   "answer": 0,
+   "explain": "Much as I admire …＝Although I admire … very much，正式的讓步句型。",
+   "level": "C1"
+  },
+  {
+   "id": 121,
+   "topic": "concession",
+   "q": "The method is effective. It is, ___, very time-consuming.",
+   "options": [
+    "nonetheless",
+    "whereas",
+    "although",
+    "despite"
+   ],
+   "answer": 0,
+   "explain": "句中插入的轉折副詞用 nonetheless（儘管如此）；whereas、although 是連接詞，despite 是介系詞。",
+   "level": "C1"
+  },
+  {
+   "id": 122,
+   "topic": "nominal",
+   "q": "The ___ of the new airport has caused considerable controversy.",
+   "options": [
+    "construction",
+    "construct",
+    "constructive",
+    "constructed"
+   ],
+   "answer": 0,
+   "explain": "冠詞 The 與 of 之間要名詞：construction。學術寫作常把動作改寫成名詞。",
+   "level": "C1"
+  },
+  {
+   "id": 123,
+   "topic": "nominal",
+   "q": "Air pollution ___ a serious threat to public health.",
+   "options": [
+    "poses",
+    "makes",
+    "does",
+    "gives"
+   ],
+   "answer": 0,
+   "explain": "固定搭配：pose a threat / risk / problem。",
+   "level": "C1"
+  },
+  {
+   "id": 124,
+   "topic": "nominal",
+   "q": "Scientists have ___ extensive research into the effects of sleep.",
+   "options": [
+    "conducted",
+    "made",
+    "done of",
+    "performed on"
+   ],
+   "answer": 0,
+   "explain": "學術搭配：conduct research（做研究）；不說 make research。",
+   "level": "C1"
+  },
+  {
+   "id": 125,
+   "topic": "nominal",
+   "q": "The rapid ___ of cities in Asia has put pressure on water supplies.",
+   "options": [
+    "expansion",
+    "expand",
+    "expansive",
+    "expanding of"
+   ],
+   "answer": 0,
+   "explain": "形容詞 rapid 後面接名詞 expansion。名詞化讓句子更正式：Cities expanded rapidly → The rapid expansion of cities。",
+   "level": "C1"
+  },
+  {
+   "id": 126,
+   "topic": "nominal",
+   "q": "Technology has had a profound ___ on the way people communicate.",
+   "options": [
+    "impact",
+    "affect",
+    "effect to",
+    "influence at"
+   ],
+   "answer": 0,
+   "explain": "have an impact on / have an effect on；affect 是動詞，不能當名詞。",
+   "level": "C1"
+  },
+  {
+   "id": 127,
+   "topic": "nominal",
+   "q": "There is a growing ___ that climate change requires urgent action.",
+   "options": [
+    "recognition",
+    "recognise",
+    "recognisable",
+    "recognised"
+   ],
+   "answer": 0,
+   "explain": "a growing + 名詞：a growing recognition that …（越來越多人認識到）。",
+   "level": "C1"
+  },
+  {
+   "id": 128,
+   "topic": "nominal",
+   "q": "The government has ___ measures to reduce traffic congestion.",
+   "options": [
+    "implemented",
+    "done",
+    "made up",
+    "realised to"
+   ],
+   "answer": 0,
+   "explain": "學術搭配：implement / introduce / take measures（實施措施）。",
+   "level": "C1"
+  },
+  {
+   "id": 129,
+   "topic": "nominal",
+   "q": "Unemployment ___ for a large proportion of the increase in crime.",
+   "options": [
+    "accounts",
+    "explains",
+    "causes",
+    "makes"
+   ],
+   "answer": 0,
+   "explain": "account for 表示「占……；是……的原因」，後面接 for。",
+   "level": "C1"
+  },
+  {
+   "id": 130,
+   "topic": "hedging",
+   "q": "The findings ___ that regular exercise reduces the risk of depression.",
+   "options": [
+    "suggest",
+    "prove",
+    "show definitely",
+    "confirm totally"
+   ],
+   "answer": 0,
+   "explain": "只根據一項研究，學術寫作用 suggest（顯示可能）比 prove（證明）更恰當。",
+   "level": "C1"
+  },
+  {
+   "id": 131,
+   "topic": "hedging",
+   "q": "Older people ___ to be less comfortable with online banking.",
+   "options": [
+    "tend",
+    "are tending",
+    "tends",
+    "tending"
+   ],
+   "answer": 0,
+   "explain": "tend to + 原形動詞：「往往」，避免把話說死；主詞 Older people 是複數，用 tend。",
+   "level": "C1"
+  },
+  {
+   "id": 132,
+   "topic": "hedging",
+   "q": "It ___ argued that tourism does more harm than good to local cultures.",
+   "options": [
+    "could be",
+    "could",
+    "can argue",
+    "is arguing"
+   ],
+   "answer": 0,
+   "explain": "It could be argued that … 是常用的緩和說法，用被動 be argued。",
+   "level": "C1"
+  },
+  {
+   "id": 133,
+   "topic": "hedging",
+   "q": "This is ___ the most important environmental issue of our time.",
+   "options": [
+    "arguably",
+    "argue",
+    "argued",
+    "arguable"
+   ],
+   "answer": 0,
+   "explain": "修飾整句或形容詞最高級用副詞 arguably（可以說）。",
+   "level": "C1"
+  },
+  {
+   "id": 134,
+   "topic": "hedging",
+   "q": "The decline in bird numbers ___ to be linked to the use of pesticides.",
+   "options": [
+    "appears",
+    "is appearing",
+    "appear",
+    "appeared to be"
+   ],
+   "answer": 0,
+   "explain": "appear to be + 形容詞或片語，表示「看來」；主詞 The decline 是單數，用 appears。",
+   "level": "C1"
+  },
+  {
+   "id": 135,
+   "topic": "hedging",
+   "q": "___ every country has experienced some degree of urban growth.",
+   "options": [
+    "Virtually",
+    "Absolutely all",
+    "Totally",
+    "Fully"
+   ],
+   "answer": 0,
+   "explain": "Virtually（幾乎）比 Absolutely all 更精確、更學術；後兩者不能修飾 every。",
+   "level": "C1"
+  },
+  {
+   "id": 136,
+   "topic": "hedging",
+   "q": "A ___ explanation for this trend is the rising cost of fuel.",
+   "options": [
+    "possible",
+    "possibly",
+    "possibility",
+    "possibilities"
+   ],
+   "answer": 0,
+   "explain": "冠詞與名詞之間要形容詞：a possible explanation（一個可能的解釋）。",
+   "level": "C1"
+  },
+  {
+   "id": 137,
+   "topic": "hedging",
+   "q": "Higher taxes on sugary drinks ___ lead to a reduction in obesity, although more evidence is needed.",
+   "options": [
+    "may",
+    "must",
+    "will certainly",
+    "are bound to"
+   ],
+   "answer": 0,
+   "explain": "後半句說還需要更多證據，所以用語氣較弱的 may；must 和 will certainly 太絕對。",
+   "level": "C1"
+  }
+ ]
+}

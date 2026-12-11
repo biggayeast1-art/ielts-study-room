@@ -92,6 +92,8 @@ h3{font-size:17px;margin:0 0 8px}
 .kbd{font-size:13px;color:var(--mute);margin-top:10px;text-align:center}
 .big{font:800 40px/1 Archivo,sans-serif}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:12px}
+#sbox .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:640px){#sbox .stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .stat{background:var(--panel);border-radius:12px;padding:14px}
 .stat span{display:block;font-size:14px;color:var(--mute)}
 .bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin:6px 0 2px}
@@ -104,6 +106,11 @@ input[type=search]{width:100%}
 .li b{font-family:Archivo}
 .tag{font-size:13px;border-radius:999px;padding:1px 8px;background:var(--panel);white-space:nowrap}
 .tag.m{background:var(--hl);color:var(--hlink)}
+.lv{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.03em;border-radius:6px;padding:0 6px;margin-left:6px;border:1px solid var(--edge);color:var(--mute);vertical-align:1px}
+.lv.c1{border-color:var(--blue);color:var(--blue)}
+.pills.sub{margin-top:-6px}
+.pills.sub .pill{min-height:38px;padding:5px 12px;font-size:15px}
+.grp{font-size:13px;color:var(--mute);margin:14px 0 8px;letter-spacing:.04em}
 .pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .pill{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;min-height:44px}
 .pill.on{background:var(--blue);color:var(--bg);border-color:var(--blue)}
@@ -177,7 +184,8 @@ input[type=search]{width:100%}
     <h3>今天的單字</h3>
     <div class="stats" id="todayStats"></div>
     <label class="set" for="newPer">每天新字 <select id="newPer"><option>10</option><option>15</option><option>20</option><option>30</option><option>40</option></select> 個</label>
-    <p class="small mute">每日進度採用間隔複習：新字先認識再考選擇題，熟悉後改考拼字。系統依你答對與否自動安排下次複習，答錯的字當天會再考一次。熟練＝複習間隔達 21 天以上。</p>
+    <label class="set" for="newLvl">新字程度 <select id="newLvl"><option value="mix">混合（C1 為主）</option><option value="C1">只出 C1 進階</option><option value="B2">只出 B2 基礎</option></select></label>
+    <p class="small mute">每日進度採用間隔複習：新字先認識再考選擇題，熟悉後改考拼字。系統依你答對與否自動安排下次複習，答錯的字當天會再考一次。熟練＝複習間隔達 21 天以上。</p><p class="small mute">單字分兩級：B2 基礎 300 字、C1 進階 584 字（雅思 7 分常用學術字）。混合模式每 3 個新字有 2 個 C1、1 個 B2，已學過的字照常複習。</p>
     <h3 style="margin-top:18px">單字表</h3>
     <input type="search" id="q" placeholder="搜尋英文或中文" aria-label="搜尋單字">
     <div class="list" id="wlist"></div>
@@ -188,19 +196,19 @@ input[type=search]{width:100%}
  <section class="view" id="v-grammar">
   <div class="grid">
    <div>
-    <div class="pills" id="gtopics"></div>
+    <div id="gtopics"></div>
     <div class="card" id="gcard" style="box-shadow:6px 6px 0 var(--hl)"></div>
    </div>
-   <div class="panel"><h3>各主題正確率</h3><div id="gstats"></div><p class="small mute">題目來自題庫，部分主題也會用雅思寫作句型自動出新題。系統依你的對錯調整：錯多的主題和題目會更常出現，連續答對的會減少。答錯的題目進「錯題本」，答對兩次後移出。鍵盤可按 A 到 D 作答，Enter 下一題。</p></div>
+   <div class="panel"><h3>各主題正確率</h3><div id="gstats"></div><p class="small mute">B2 基礎主題是雅思 6 分常見錯誤；C1 進階主題是 7 分需要的句型，例如倒裝、分詞構句、學術語氣。題目來自題庫，部分主題也會用雅思寫作句型自動出新題。系統依你的對錯調整：錯多的主題和題目會更常出現，連續答對的會減少。答錯的題目進「錯題本」，答對兩次後移出。鍵盤可按 A 到 D 作答，Enter 下一題。</p></div>
   </div>
  </section>
  <section class="view" id="v-fix">
   <div class="grid">
    <div>
-    <div class="pills" id="ftopics"></div>
+    <div id="ftopics"></div>
     <div class="card" id="fcard" style="box-shadow:6px 6px 0 var(--hl)"></div>
    </div>
-   <div class="panel"><h3>各主題正確率</h3><div id="fstats"></div><p class="small mute">句子取材自雅思寫作常見錯誤，每句四個底線部分只有一處錯。答錯多的主題和題目會更常出現；答錯的題目進「錯題本」，答對兩次後移出。鍵盤可按 A 到 D 作答，Enter 下一題。</p></div>
+   <div class="panel"><h3>各主題正確率</h3><div id="fstats"></div><p class="small mute">句子取材自雅思寫作常見錯誤，分 B2 基礎與 C1 進階兩級，每句四個底線部分只有一處錯。答錯多的主題和題目會更常出現；答錯的題目進「錯題本」，答對兩次後移出。鍵盤可按 A 到 D 作答，Enter 下一題。</p></div>
   </div>
  </section>
  <section class="view" id="v-reading"><div id="rbox"></div></section>
@@ -282,6 +290,7 @@ function streak(){let n=0,d=today();const L=S.log.days;const act=x=>L[x]&&(L[x].
 
 /* ---------- vocab + SRS ---------- */
 let V=[],queue=[],cur=null;
+const lvTag=l=>l?`<span class="lv${l==='C1'?' c1':''}">${l}</span>`:'';
 const byId={};
 function allCards(){const mine=Object.values(S.mine.words).map(w=>({id:'m:'+w.b,word:w.b,phonetic:w.p,zh:w.z,en:[],tags:['閱讀加入'],mine:true}));return V.concat(mine)}
 function next(c,g){
@@ -298,7 +307,9 @@ function buildQueue(){
  const due=cards.filter(c=>S.srs.cards[c.id]&&S.srs.cards[c.id].d<=t).sort((a,b)=>S.srs.cards[a.id].d<S.srs.cards[b.id].d?-1:1);
  const left=Math.max(0,(+S.settings.newPer||15)-((S.log.days[t]||{}).n||0));
  const fresh=cards.filter(c=>!S.srs.cards[c.id]);
- const newMine=fresh.filter(c=>c.mine),newV=fresh.filter(c=>!c.mine);
+ const newMine=fresh.filter(c=>c.mine),lvl=S.settings.lvl||'mix';
+ const b2=fresh.filter(c=>!c.mine&&c.level!=='C1'),c1=fresh.filter(c=>!c.mine&&c.level==='C1');
+ let newV=[];if(lvl==='B2')newV=b2;else if(lvl==='C1')newV=c1;else{let i=0,j=0;while(i<c1.length||j<b2.length){if(i<c1.length)newV.push(c1[i++]);if(i<c1.length)newV.push(c1[i++]);if(j<b2.length)newV.push(b2[j++])}}
  queue=due.concat(newMine.concat(newV).slice(0,left));
  if(vmode==='daily')Q=null;
 }
@@ -354,7 +365,7 @@ function renderCard(){
  if(!cur){Q=null;box.innerHTML='<div class="card"><div class="empty"><div class="big">今天完成了</div><p class="mute">今天的複習和新字都完成了。想多練可以切到「隨機練習」，或再加一些新字。</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px"><button class="btn" id="more" style="padding:0 18px">再加 10 個新字</button><button class="btn main" id="toquiz" style="padding:0 18px;grid-column:auto">去隨機練習</button></div></div></div>';$('#more').onclick=()=>{S.settings.newPer=(+S.settings.newPer||15)+10;save('settings');$('#newPer').value=String(S.settings.newPer);refresh()};$('#toquiz').onclick=()=>{vmode='quiz';renderCard();renderSide()};return}
  if(!Q||Q.c!==cur)Q=makeQ(cur,typeFor(cur,false));
  const isNew=!S.srs.cards[cur.id];
- drawQ(box,`<span>${isNew?'新字':'複習'}${cur.mine?'・從閱讀加入':''}</span><span>今天還剩 ${queue.length} 個</span>`);
+ drawQ(box,`<span>${isNew?'新字':'複習'}${cur.mine?'・從閱讀加入':''}${lvTag(cur.level)}</span><span>今天還剩 ${queue.length} 個</span>`);
 }
 function drawQ(box,meta){
  const q=Q,c=q.c;let body='';
@@ -450,7 +461,7 @@ function renderQuiz(){
  if(!quiz.cur)quiz.cur=pickWord();
  const c=quiz.cur;
  if(!Q||Q.c!==c)Q=makeQ(c,typeFor(c,true));
- drawQ(box,`<span>隨機練習・${esc(levelOf(c))}</span><span>本次 ${quiz.right} / ${quiz.n}</span>`);
+ drawQ(box,`<span>隨機練習・${esc(levelOf(c))}${lvTag(c.level)}</span><span>本次 ${quiz.right} / ${quiz.n}</span>`);
 }
 document.querySelectorAll('#vmode .pill').forEach(b=>b.onclick=()=>{if(vmode===b.dataset.m)return;vmode=b.dataset.m;Q=null;renderCard();renderSide()});
 document.addEventListener('keydown',e=>{
@@ -492,14 +503,24 @@ function renderSide(){
  $('#todayStats').innerHTML=[['待背',queue.length],['今日已答',d.v||0],['已學',learned],['熟練',mast]].map(([l,n])=>`<div class="stat"><span>${l}</span><b class="big" style="font-size:28px">${n}</b></div>`).join('');
  const q=($('#q').value||'').trim().toLowerCase();
  const rows=allCards().filter(w=>!q||w.word.includes(q)||(w.zh||[]).join().includes(q)).slice(0,300);
- $('#wlist').innerHTML=rows.length?rows.map(w=>{const s=c[w.id];const tg=!s?'<span class="tag">未學</span>':s.i>=21?'<span class="tag m">熟練</span>':`<span class="tag">${s.d<=t?'待複習':esc(s.d.slice(5))+' 複習'}</span>`;return `<div class="li"><b>${esc(w.word)}</b><span class="d small mute">${esc((w.zh||[''])[0])}</span>${tg}</div>`}).join(''):'<p class="mute" style="padding:12px">找不到符合的單字</p>';
+ $('#wlist').innerHTML=rows.length?rows.map(w=>{const s=c[w.id];const tg=!s?'<span class="tag">未學</span>':s.i>=21?'<span class="tag m">熟練</span>':`<span class="tag">${s.d<=t?'待複習':esc(s.d.slice(5))+' 複習'}</span>`;return `<div class="li"><b>${esc(w.word)}${w.level==='C1'?lvTag('C1'):''}</b><span class="d small mute">${esc((w.zh||[''])[0])}</span>${tg}</div>`}).join(''):'<p class="mute" style="padding:12px">找不到符合的單字</p>';
 }
 $('#q').oninput=renderSide;
 $('#newPer').onchange=e=>{S.settings.newPer=+e.target.value;save('settings');refresh()};
+$('#newLvl').onchange=e=>{S.settings.lvl=e.target.value;save('settings');refresh()};
 
 /* ---------- grammar ---------- */
-let G=null,F=null,gTopic='all',gq=null,gDone=false,gRecent=[];
-let fTopic='all',fq=null,fDone=false,fRecent=[];
+let G=null,F=null,gTopic='all',gLvl='all',gq=null,gDone=false,gRecent=[];
+let fTopic='all',fLvl='all',fq=null,fDone=false,fRecent=[];
+const tLv=t=>((G&&G.tById[t])||{}).level||'B2';
+function lvlFilter(items,topic,lvl){if(topic==='wrong')return items;if(topic!=='all')return items.filter(x=>x.topic===topic);if(lvl!=='all')return items.filter(x=>tLv(x.topic)===lvl);return items}
+function topicPills(el,topics,lvl,topic,wrongN,onPick){
+ const lv=[['all','全部程度'],['B2','B2 基礎'],['C1','C1 進階']];
+ const ts=topics.filter(t=>lvl==='all'||t.level===lvl);
+ const short=t=>t.name.split('：')[0].split('（')[0].split(' ')[0];
+ el.innerHTML=`<div class="pills">${lv.map(([id,n])=>`<button class="pill${topic!=='wrong'&&lvl===id?' on':''}" data-l="${id}">${n}</button>`).join('')}<button class="pill${topic==='wrong'?' on':''}" data-t="wrong">錯題本 ${wrongN}</button></div><div class="pills sub"><button class="pill${topic==='all'?' on':''}" data-t="all">${lvl==='all'?'全部主題':lvl+' 全部主題'}</button>${ts.map(t=>`<button class="pill${topic===t.id?' on':''}" data-t="${t.id}">${esc(short(t))}${lvl==='all'&&t.level==='C1'?lvTag('C1'):''}</button>`).join('')}</div>`;
+ el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.l)onPick(b.dataset.l,'all');else onPick(lvl,b.dataset.t)});
+}
 const RND=a=>a[Math.floor(Math.random()*a.length)];
 const yr=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 const MET=['the unemployment rate','the birth rate','the proportion of people who cycle to work','the percentage of households with internet access','the share of energy produced from solar power','the rate of recycling','the proportion of students who studied online'];
@@ -539,6 +560,23 @@ const GEN={
   ()=>{const m=RND(MET),a=yr(10,70),y=yr(1995,2020);return mk('prep','at',`In ${y}, ${m} stood ___ ${a}%.`,['at','on','in','by'],0,'stand at + 數值：表示當時的數值。')},
   ()=>{const m=RND(MET);return mk('prep','incin',`There was a steady increase ___ ${m}.`,['in','of','at','on'],0,'an increase in + 增加的事物；an increase of + 數量。')}
  ],
+ inversion:[
+  ()=>{const x=RND([['has the policy reduced','the policy has reduced','unemployment','it has also increased public debt'],['has the city expanded','the city has expanded','its metro network','it has also cut bus fares'],['have online courses lowered','online courses have lowered','the cost of education','they have also made it more flexible'],['has the company raised','the company has raised','salaries','it has also offered more holidays']]);return mk('inversion','notonly',`Not only ___ ${x[2]}, but ${x[3]}.`,[x[0],x[1],x[0].replace(/^(has|have) (\w+) (\w+)/,'did $2 $3'),x[1].replace(/ (has|have) /,' ')],0,'Not only 放句首要倒裝：助動詞（has / have）移到主詞前面。')},
+  ()=>{const a=RND(['Rarely','Seldom','Never before']),x=RND([['seen','such a rapid rise in house prices'],['witnessed','so many people moving to the cities'],['experienced','such extreme summer temperatures']]);return mk('inversion','neg',`${a} ___ ${x[1]}.`,['have we '+x[0],'we have '+x[0],'we '+x[0],x[0]+' have we'],0,`否定意味的副詞 ${a} 放句首，後面用疑問句語序：have we ${x[0]}。`)},
+  ()=>{const x=RND([['the government','acted','the crisis','avoided'],['the warning','been issued','the damage','reduced'],['the company','invested','the losses','prevented']]);return mk('inversion','had',`___ ${x[0]} ${x[1]} sooner, ${x[2]} might have been ${x[3]}.`,['Had','If','Should','Were'],0,'Had + 主詞 + p.p. ＝ If + 主詞 + had + p.p.，第三類條件句省略 if 的倒裝。')}
+ ],
+ concession:[
+  ()=>{const x=RND([['the high cost','the cost was high'],['the bad weather','the weather was bad'],['strong opposition','there was strong opposition'],['the lack of funding','funding was limited']]),y=RND(['the project went ahead','the plan was approved','the event was a success']);const np=Math.random()<.5;return np?mk('concession','np',`___ ${x[0]}, ${y}.`,['Despite','Although','However','Whereas'],0,`後面接名詞片語（${x[0]}），用介系詞 Despite；Although 要接完整子句。`):mk('concession','cl',`___ ${x[1]}, ${y}.`,['Although','Despite','In spite of','However'],0,`後面接完整子句（${x[1]}），用連接詞 Although；Despite / In spite of 後面接名詞。`)},
+  ()=>{const x=RND([['older people prefer newspapers','younger people get their news online'],['some cities have expanded their metro systems','others still rely on buses'],['men spent more time on sport','women spent more time on reading'],['exports rose steadily','imports remained flat']]);return mk('concession','whereas',`${x[0][0].toUpperCase()+x[0].slice(1)}, ___ ${x[1]}.`,['whereas','however','despite','nevertheless'],0,'用逗號連接兩個對比子句要用連接詞 whereas；however 和 nevertheless 是副詞，不能直接連接子句。圖表寫作比較數據很常用。')}
+ ],
+ participle:[
+  ()=>{const x=RND([['Built','Building','Having built','To build','in 1889','the tower','建造'],['Founded','Founding','Having founded','To found','in 1636','the university','創立'],['Located','Locating','Having located','To locate','near the coast','the town','設置'],['Designed','Designing','Having designed','To design','by a local architect','the library','設計']]);return mk('participle','pp',`___ ${x[4]}, ${x[5]} attracts thousands of visitors every year.`,[x[0],x[1],x[2],x[3]],0,`${x[5]} 是「被」${x[6]}的，用過去分詞 ${x[0]} 開頭的分詞構句表示被動。`)},
+  ()=>{const m=RND(MET),a=yr(20,60),y=yr(2000,2020);return mk('participle','res',`${m[0].toUpperCase()+m.slice(1)} rose sharply in ${y}, ___ a peak of ${a}%.`,['reaching','reached','and reach','to reached'],0,'逗號後用現在分詞片語表示結果：…, reaching a peak of …。圖表寫作很常用。')}
+ ],
+ hedging:[
+  ()=>{const x=RND([['Older people','be less confident with new technology'],['Students who sleep well','perform better in exams'],['People in cities','have smaller families'],['Children who read often','have a wider vocabulary']]);return mk('hedging','tend',`${x[0]} ___ ${x[1]}.`,['tend to','tends to','are tend to','tending to'],0,`tend to + 原形動詞表示「往往」，避免把話說死；主詞 ${x[0]} 是複數，用 tend to。`)},
+  ()=>{const x=RND(['taxing sugary drinks','banning cars from city centres','making university education free','raising the retirement age']);return mk('hedging','argued',`It could ___ that ${x} would do more harm than good.`,['be argued','argue','be arguing','have argue'],0,'It could be argued that … 是學術寫作常用的緩和說法，用被動 be argued。')}
+ ],
  wordform:[
   ()=>{const a=RND(ADV),m=RND(MET),t=RND(TR);return mk('wordform','adv',`${m[0].toUpperCase()+m.slice(1)} ${t[0]} ___ over the period.`,[a[0],a[1],a[2],a[3]],0,`修飾動詞 ${t[0]} 要用副詞 ${a[0]}。`)},
   ()=>{const a=RND(ADV),m=RND(MET),n=RND(['rise','fall','increase','decline']);return mk('wordform','adj',`There was a ${'___'} ${n} in ${m} after 2010.`,[a[1],a[0],a[2],a[3]],0,`修飾名詞 ${n} 要用形容詞 ${a[1]}。`)}
@@ -549,6 +587,8 @@ const FGEN={
  agreement:[()=>{const [n,c]=RND(PL),y=yr(2000,2015),t=RND(TR);return {id:'g:agreement:fnum',topic:'agreement',s:`The number of [${n}] ${c} [have] ${t[1]} [considerably] [since] ${y}.`,answer:1,fix:'has',explain:'主詞是 The number（單數），動詞用 has。',gen:true}}],
  tenses:[()=>{const m=RND(MET),y=yr(1990,2012),p=yr(10,60),t=RND(TR);return {id:'g:tenses:fyear',topic:'tenses',s:`[In] ${y}, ${m} [has ${t[1]}] [to] ${p}%, [according to] the data.`,answer:1,fix:t[0],explain:`In ${y} 是明確的過去時間，用過去式 ${t[0]}，不用現在完成式。`,gen:true}}],
  wordform:[()=>{const a=RND(ADV),m=RND(MET),t=RND(TR);return {id:'g:wordform:fadv',topic:'wordform',s:`[Between] 2000 and 2020, ${m} [${t[0]}] [${a[1]}] [before] levelling off.`,answer:2,fix:a[0],explain:`修飾動詞 ${t[0]} 要用副詞 ${a[0]}。`,gen:true}}],
+ concession:[()=>{const x=RND([['the high cost','the cost was high'],['the bad weather','the weather was bad'],['strong opposition','there was strong opposition']]),y=RND(['the project went ahead','the plan was approved','the event was a success']);return {id:'g:concession:fdes',topic:'concession',s:`[Despite] ${x[1].replace(/ (was|were) /,' [$1] ')}, [${y.split(' ')[0]} ${y.split(' ')[1]}] [${y.split(' ').slice(2).join(' ')}].`,answer:0,fix:'Although',explain:`Despite 後面要接名詞片語，這裡接的是完整子句（${x[1]}），要改成 Although；或改成 Despite ${x[0]}。`,gen:true}}],
+ advcond:[()=>{const x=RND([['vital','attend','attends','the safety briefing'],['essential','submit','submits','the form on time'],['important','complete','completes','the online course']]);return {id:'g:advcond:fsub',topic:'advcond',s:`It [is] ${x[0]} that [every] student [${x[2]}] ${x[3]} [before] the term starts.`,answer:2,fix:x[1],explain:`It is ${x[0]} that … 後面的子句用原形動詞：${x[1]}，不加 s。`,gen:true}}],
  prep:[()=>{const m=RND(MET),a=yr(10,40),b=a+yr(5,30);return {id:'g:prep:ffrom',topic:'prep',s:`${m[0].toUpperCase()+m.slice(1)} [rose] [from] ${a}% [at] ${b}% [over] the decade.`,answer:2,fix:'to',explain:'rise from X to Y：從某數值上升到某數值。',gen:true}}]
 };
 /* weighting: wrong often → more often; right in a row → less often */
@@ -562,26 +602,25 @@ function pickG(){
  let items=G.questions.map(q=>({topic:q.topic,id:q.id,q}));
  GEN&&Object.keys(GEN).forEach(t=>GEN[t].forEach(f=>{const s=f();items.push({topic:t,id:s.id,make:f})}));
  if(gTopic==='wrong')items=items.filter(x=>(store[x.id]||{}).w>0);
- else if(gTopic!=='all')items=items.filter(x=>x.topic===gTopic);
+ items=lvlFilter(items,gTopic,gLvl);
  const pool=items.filter(x=>!gRecent.includes(x.id));const use=pool.length?pool:items;
  if(!use.length){gq=null;return}
  const tw={};
  const it=wpick(use,x=>{const base=wOf(store[x.id])*(x.make?.7:1);if(gTopic!=='all')return base;if(!(x.topic in tw))tw[x.topic]=.6+(1-topicAcc(store,x.topic,gTopicOf))*1.6;return base*tw[x.topic]});
- gq=it.make?it.make():it.q;
+ if(it.make)gq=it.make();else{const o=it.q.options.map((x,i)=>[x,i===it.q.answer]);if(!/no article/.test(o.join()))shuffle(o);gq=Object.assign({},it.q,{options:o.map(x=>x[0]),answer:o.findIndex(x=>x[1])})}
  gRecent.unshift(gq.id);gRecent.length=Math.min(gRecent.length,6);
 }
 function renderG(){
  if(!G)return;
  const tn=Object.fromEntries(G.topics.map(t=>[t.id,t.name]));
  const wrongN=Object.keys(S.grammar.q).filter(k=>S.grammar.q[k].w>0&&gTopicOf(k)).length;
- $('#gtopics').innerHTML=[['all','全部'],...G.topics.map(t=>[t.id,t.name.split('：')[0].split('（')[0].split(' ')[0]]),['wrong','錯題本 '+wrongN]].map(([id,n])=>`<button class="pill${gTopic===id?' on':''}" data-t="${id}">${esc(n)}</button>`).join('');
- $('#gtopics').querySelectorAll('button').forEach(b=>b.onclick=()=>{gTopic=b.dataset.t;gq=null;pickG();gDone=false;renderG()});
+ topicPills($('#gtopics'),G.topics,gLvl,gTopic,wrongN,(l,t)=>{gLvl=l;gTopic=t;gq=null;pickG();gDone=false;renderG()});
  const box=$('#gcard');
  if(!gq){box.innerHTML='<div class="empty"><div class="big">錯題本是空的</div><p class="mute">目前沒有答錯的題目，太棒了。</p></div>'}
  else{
   const st=S.grammar.q[gq.id];
   const parts=esc(gq.q).split('___');
-  box.innerHTML=`<div class="meta"><span>${esc(tn[gq.topic])}</span><span>${gq.gen?'自動出題':'題庫第 '+gq.id+' 題'}${st&&st.ta?`・對 ${st.tc} 錯 ${st.ta-st.tc}`:''}</span></div>
+  box.innerHTML=`<div class="meta"><span>${esc(tn[gq.topic])}${lvTag(tLv(gq.topic))}</span><span>${gq.gen?'自動出題':'題庫第 '+gq.id+' 題'}${st&&st.ta?`・對 ${st.tc} 錯 ${st.ta-st.tc}`:''}</span></div>
   <p class="q">${parts[0]}${parts.length>1?`<span style="border-bottom:2px solid var(--ink);display:inline-block;min-width:4em">&nbsp;</span>${parts[1]}`:''}</p>
   <div class="opts">${gq.options.map((o,i)=>`<button class="opt" data-i="${i}">${String.fromCharCode(65+i)}. ${esc(o)}</button>`).join('')}</div>
   <div class="exp" id="gexp"></div>
@@ -592,8 +631,9 @@ function renderG(){
  gStats();
 }
 function statBars(topics,store,topicOf){
- return topics.map(t=>{let c=0,a=0;for(const k in store){if(topicOf(k)===t.id){c+=store[k].tc||0;a+=store[k].ta||0}}const p=a?Math.round(c/a*100):null;
-  return `<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;gap:8px"><span class="small">${esc(t.name)}</span><b class="small en">${p===null?'未作答':p+'%・'+a+' 題'}</b></div><div class="bar"><i style="width:${p||0}%"></i></div></div>`}).join('');
+ const one=t=>{let c=0,a=0;for(const k in store){if(topicOf(k)===t.id){c+=store[k].tc||0;a+=store[k].ta||0}}const p=a?Math.round(c/a*100):null;
+  return `<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;gap:8px"><span class="small">${esc(t.name)}</span><b class="small en">${p===null?'未作答':p+'%・'+a+' 題'}</b></div><div class="bar"><i style="width:${p||0}%"></i></div></div>`};
+ return [['B2','B2 基礎'],['C1','C1 進階（雅思 7 分）']].map(([l,n])=>{const ts=topics.filter(t=>(t.level||'B2')===l);return ts.length?`<p class="grp">${n}</p>`+ts.map(one).join(''):''}).join('');
 }
 function gStats(){$('#gstats').innerHTML=statBars(G.topics,S.grammar.q,gTopicOf)}
 function record(store,id,ok){const s=store[id]||{c:0,w:0,tc:0,ta:0};s.ta++;if(ok){s.tc++;s.c++;if(s.w>0&&s.c>=2)s.w=0}else{s.w++;s.c=0}store[id]=s}
@@ -612,7 +652,7 @@ function pickF(){
  let items=F.items.map(x=>({topic:x.topic,id:x.id,x}));
  Object.keys(FGEN).forEach(t=>FGEN[t].forEach(f=>{const s=f();items.push({topic:t,id:s.id,make:f})}));
  if(fTopic==='wrong')items=items.filter(x=>(store[x.id]||{}).w>0);
- else if(fTopic!=='all')items=items.filter(x=>x.topic===fTopic);
+ items=lvlFilter(items,fTopic,fLvl);
  const pool=items.filter(x=>!fRecent.includes(x.id));const use=pool.length?pool:items;
  if(!use.length){fq=null;return}
  const tw={};
@@ -626,14 +666,13 @@ function renderF(){
  const topics=G.topics.filter(t=>F.items.some(x=>x.topic===t.id));
  const tn=Object.fromEntries(G.topics.map(t=>[t.id,t.name]));
  const wrongN=Object.keys(store).filter(k=>store[k].w>0&&fTopicOf(k)).length;
- $('#ftopics').innerHTML=[['all','全部'],...topics.map(t=>[t.id,t.name.split('：')[0].split('（')[0].split(' ')[0]]),['wrong','錯題本 '+wrongN]].map(([id,n])=>`<button class="pill${fTopic===id?' on':''}" data-t="${id}">${esc(n)}</button>`).join('');
- $('#ftopics').querySelectorAll('button').forEach(b=>b.onclick=()=>{fTopic=b.dataset.t;fq=null;pickF();fDone=false;renderF()});
+ topicPills($('#ftopics'),topics,fLvl,fTopic,wrongN,(l,t)=>{fLvl=l;fTopic=t;fq=null;pickF();fDone=false;renderF()});
  const box=$('#fcard');
  if(!fq){box.innerHTML='<div class="empty"><div class="big">錯題本是空的</div><p class="mute">目前沒有答錯的改錯題。</p></div>'}
  else{
   const st=store[fq.id];let k=-1;
   const html=esc(fq.s).replace(/\[([^\]]+)\]/g,(m,t)=>{k++;return `<button class="seg" data-i="${k}"><span class="lt">${String.fromCharCode(65+k)}</span>${t}</button>`});
-  box.innerHTML=`<div class="meta"><span>${esc(tn[fq.topic]||'')}</span><span>${fq.gen?'自動出題':'題庫第 '+fq.id+' 題'}${st&&st.ta?`・對 ${st.tc} 錯 ${st.ta-st.tc}`:''}</span></div>
+  box.innerHTML=`<div class="meta"><span>${esc(tn[fq.topic]||'')}${lvTag(tLv(fq.topic))}</span><span>${fq.gen?'自動出題':'題庫第 '+fq.id+' 題'}${st&&st.ta?`・對 ${st.tc} 錯 ${st.ta-st.tc}`:''}</span></div>
   <p class="qlab">找出句子裡錯誤的部分（只有一處錯）</p>
   <p class="q fixs">${html}</p>
   <div class="exp" id="fexp"></div>
@@ -719,11 +758,14 @@ function checkR(){
 /* ---------- stats ---------- */
 function renderStats(){
  const c=S.srs.cards,ids=Object.keys(c),t=today();
- let ta=0,tc=0;Object.values(S.grammar.q).forEach(s=>{ta+=s.ta||0;tc+=s.tc||0});
+ const ga={B2:[0,0],C1:[0,0]};const addG=(store,tf)=>{for(const k in store){const t=tf(k);if(!t)continue;const a=ga[tLv(t)];a[0]+=store[k].tc||0;a[1]+=store[k].ta||0}};addG(S.grammar.q,gTopicOf);addG(S.grammar.f||{},fTopicOf);
+ const gp=l=>ga[l][1]?Math.round(ga[l][0]/ga[l][1]*100)+'%':'尚無';
+ const vb=l=>V.filter(w=>w.level===l);const vl=l=>vb(l).filter(w=>c[w.id]).length+' / '+vb(l).length;
+ const rd=l=>R?R.passages.filter(x=>x.level===l&&S.reading.done[x.id]).length+' / '+R.passages.filter(x=>x.level===l).length:'';
  const cells=[];const start=addDays(t,-83);
  for(let i=0;i<84;i++){const d=addDays(start,i);const L=S.log.days[d];const n=L?L.v+L.g*2+L.r*5:0;cells.push(`<i class="${n>=40?'l3':n>=15?'l2':n>0?'l1':''}${d===t?' t':''}" title="${d}：${n?'練習 '+n+' 分':'沒有練習'}"></i>`)}
  const total=allCards().length;
- const box=[['連續天數',streak()+' 天'],['已學單字',ids.length+' / '+total],['熟練單字',ids.filter(i=>c[i].i>=21).length],['文法正確率',ta?Math.round(tc/ta*100)+'%':'尚無'],['完成短文',Object.keys(S.reading.done).length+' / '+R?.passages.length]];
+ const box=[['連續天數',streak()+' 天'],['熟練單字',ids.filter(i=>c[i].i>=21).length],['已學單字 B2',vl('B2')],['已學單字 C1',vl('C1')],['文法正確率 B2',gp('B2')],['文法正確率 C1',gp('C1')],['完成短文 B2',rd('B2')],['完成短文 C1',rd('C1')]];
  const up=[];for(let i=1;i<=7;i++){const d=addDays(t,i);up.push([d,ids.filter(x=>c[x].d===d).length])}
  const mx=Math.max(1,...up.map(u=>u[1]));
  $('#sbox').innerHTML=`<h2>學習進度</h2><div class="stats">${box.map(([l,n])=>`<div class="stat"><span>${l}</span><b class="big" style="font-size:30px">${esc(n)}</b></div>`).join('')}</div>
@@ -747,7 +789,7 @@ function route(){
  if(ok==='reading'&&R&&!rOpen)renderRList();
 }
 function refresh(){
- $('#newPer').value=String(S.settings.newPer||15);
+ $('#newPer').value=String(S.settings.newPer||15);$('#newLvl').value=S.settings.lvl||'mix';
  if(V.length){buildQueue();renderCard();renderSide()}
  if(G){if(!gq)pickG();renderG()}
  if(F&&G){if(!fq)pickF();renderF()}
@@ -756,8 +798,8 @@ function refresh(){
 }
 window.addEventListener('hashchange',route);
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u);return r.json()}
-Promise.all([getJSON('data/vocab-batch1.json'),getJSON('data/grammar-batch1.json'),getJSON('data/reading-batch1.json'),getJSON('data/reading-lookup.json'),getJSON('data/grammar-batch2.json'),getJSON('data/fix-batch1.json'),getJSON('data/reading-batch2.json')])
- .then(([v,g,r,l,g2,f,r2])=>{r.passages=r.passages.concat(r2.passages);V=v.words.map(w=>Object.assign({},w,{id:'v:'+w.word}));g.topics=g.topics.concat(g2.topics);g.questions=g.questions.concat(g2.questions);g.byId=Object.fromEntries(g.questions.map(q=>[q.id,q]));G=g;f.byId=Object.fromEntries(f.items.map(x=>[x.id,x]));F=f;R=r;LK=l;refresh()})
+Promise.all([getJSON('data/vocab-batch1.json'),getJSON('data/grammar-batch1.json'),getJSON('data/reading-batch1.json'),getJSON('data/reading-lookup.json'),getJSON('data/grammar-batch2.json'),getJSON('data/fix-batch1.json'),getJSON('data/reading-batch2.json'),getJSON('data/vocab-batch2.json'),getJSON('data/grammar-batch3.json'),getJSON('data/fix-batch2.json')])
+ .then(([v,g,r,l,g2,f,r2,v2,g3,f2])=>{r.passages=r.passages.concat(r2.passages);V=v.words.map(w=>Object.assign({level:'B2'},w,{id:'v:'+w.word})).concat(v2.words.map(w=>Object.assign({},w,{id:'v:'+w.word})));g.topics=g.topics.concat(g2.topics).map(t=>Object.assign({level:'B2'},t)).concat(g3.topics);g.questions=g.questions.concat(g2.questions,g3.questions);g.tById=Object.fromEntries(g.topics.map(t=>[t.id,t]));f.items=f.items.concat(f2.items);g.byId=Object.fromEntries(g.questions.map(q=>[q.id,q]));G=g;f.byId=Object.fromEntries(f.items.map(x=>[x.id,x]));F=f;R=r;LK=l;refresh()})
  .catch(()=>{$('#cardbox').innerHTML='<div class="card"><p>教材載入失敗，請重新整理頁面。</p></div>'});
 renderChips();route();
 connect();

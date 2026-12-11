@@ -1,0 +1,258 @@
+{
+ "source": "Original error-correction items written for this project at IELTS band 7 level (C1). Each sentence has four bracketed parts; exactly one is wrong.",
+ "level": "C1",
+ "items": [
+  {
+   "id": 47,
+   "topic": "inversion",
+   "s": "[Not only] [the company reduced] its costs, but it [also] [improved] productivity.",
+   "answer": 1,
+   "fix": "did the company reduce",
+   "explain": "Not only 放句首要倒裝：Not only did the company reduce …。",
+   "level": "C1"
+  },
+  {
+   "id": 48,
+   "topic": "inversion",
+   "s": "Rarely [does] a single policy [solve] such a complex problem, [and] this one [is not exception].",
+   "answer": 3,
+   "fix": "is no exception",
+   "explain": "固定說法 be no exception（也不例外），不是 not exception。倒裝部分 Rarely does … solve 是正確的。",
+   "level": "C1"
+  },
+  {
+   "id": 49,
+   "topic": "inversion",
+   "s": "[Had] the warning [been issued] earlier, fewer people [would be] [injured] in the storm.",
+   "answer": 2,
+   "fix": "would have been",
+   "explain": "Had … been issued 是第三類條件（過去），主要子句要用 would have been injured。",
+   "level": "C1"
+  },
+  {
+   "id": 50,
+   "topic": "inversion",
+   "s": "[No sooner] had the shop [opened] [when] customers [started] queuing outside.",
+   "answer": 2,
+   "fix": "than",
+   "explain": "No sooner … than …，不用 when；Hardly … when … 才用 when。",
+   "level": "C1"
+  },
+  {
+   "id": 51,
+   "topic": "participle",
+   "s": "[Located] near the coast, [the town] attracts [thousands of] tourists [every summers].",
+   "answer": 3,
+   "fix": "every summer",
+   "explain": "every 後面接單數名詞：every summer。",
+   "level": "C1"
+  },
+  {
+   "id": 52,
+   "topic": "participle",
+   "s": "[Having finished] the survey, [the results] [were sent] to the [research] team.",
+   "answer": 1,
+   "fix": "the researchers sent the results",
+   "explain": "分詞構句的主詞要和主要子句一致：完成調查的是研究人員，不是 the results（懸垂分詞）。可改為 Having finished the survey, the researchers sent the results …。",
+   "level": "C1"
+  },
+  {
+   "id": 53,
+   "topic": "participle",
+   "s": "Most of the people [interviewing] for the study [said] that they [would prefer] to [work] from home.",
+   "answer": 0,
+   "fix": "interviewed",
+   "explain": "受訪者是「被訪問」的，用過去分詞 interviewed。",
+   "level": "C1"
+  },
+  {
+   "id": 54,
+   "topic": "participle",
+   "s": "Sales rose [steadily] [throughout] the year, [reached] a peak [of] 5,000 units in December.",
+   "answer": 2,
+   "fix": "reaching",
+   "explain": "逗號後的分詞片語表示結果，要用 reaching；reached 會變成兩個動詞沒有連接詞。",
+   "level": "C1"
+  },
+  {
+   "id": 55,
+   "topic": "advcond",
+   "s": "If the city [had invested] in public transport twenty years ago, traffic [will not be] so [bad] [now].",
+   "answer": 1,
+   "fix": "would not be",
+   "explain": "混合條件句：過去的假設影響現在，主要子句用 would + 原形，不用 will。",
+   "level": "C1"
+  },
+  {
+   "id": 56,
+   "topic": "advcond",
+   "s": "It is [vital] that [every] student [attends] the [safety] briefing.",
+   "answer": 2,
+   "fix": "attend",
+   "explain": "It is vital that … 子句用原形動詞：attend，不加 s。",
+   "level": "C1"
+  },
+  {
+   "id": 57,
+   "topic": "advcond",
+   "s": "The doctor [suggested] that [he] [reduces] [the amount of] sugar in his diet.",
+   "answer": 2,
+   "fix": "reduce",
+   "explain": "suggest that … 子句用原形動詞：reduce。",
+   "level": "C1"
+  },
+  {
+   "id": 58,
+   "topic": "advcond",
+   "s": "I [wish] I [have chosen] a [different] subject [when] I started university.",
+   "answer": 1,
+   "fix": "had chosen",
+   "explain": "對過去的遺憾用 wish + 過去完成式：had chosen。",
+   "level": "C1"
+  },
+  {
+   "id": 59,
+   "topic": "cleft",
+   "s": "It was [not until] 1969 [when] humans [first] [landed] on the Moon.",
+   "answer": 1,
+   "fix": "that",
+   "explain": "It was not until … that …，固定用 that。",
+   "level": "C1"
+  },
+  {
+   "id": 60,
+   "topic": "cleft",
+   "s": "[What] most students [need] [are] more practical [experience].",
+   "answer": 2,
+   "fix": "is",
+   "explain": "What 子句當主詞視為單數，動詞用 is。",
+   "level": "C1"
+  },
+  {
+   "id": 61,
+   "topic": "cleft",
+   "s": "The reason [why] prices rose [is because] demand [increased] [sharply].",
+   "answer": 1,
+   "fix": "is that",
+   "explain": "The reason why … is that …；is because 和 reason 重複。",
+   "level": "C1"
+  },
+  {
+   "id": 62,
+   "topic": "cleft",
+   "s": "[If] the plan will work [depends on] [how much] funding [is] available.",
+   "answer": 0,
+   "fix": "Whether",
+   "explain": "放在句首當主詞的「是否」要用 Whether，不能用 If。",
+   "level": "C1"
+  },
+  {
+   "id": 63,
+   "topic": "concession",
+   "s": "[Despite] the [weather was] bad, the match [went ahead] [as planned].",
+   "answer": 1,
+   "fix": "the bad weather",
+   "explain": "Despite 後面接名詞片語：Despite the bad weather；如果要接子句，改用 Although。",
+   "level": "C1"
+  },
+  {
+   "id": 64,
+   "topic": "concession",
+   "s": "[Although] the cost [was high], [but] the project [was completed] on time.",
+   "answer": 2,
+   "fix": "(刪除 but)",
+   "explain": "Although 和 but 不能同時用在同一句，刪掉 but。",
+   "level": "C1"
+  },
+  {
+   "id": 65,
+   "topic": "concession",
+   "s": "Some countries [rely on] coal, [however] others [have invested] heavily [in] solar power.",
+   "answer": 1,
+   "fix": "whereas",
+   "explain": "however 是副詞，不能用逗號直接連接兩個子句；改用 whereas，或用分號：; however,。",
+   "level": "C1"
+  },
+  {
+   "id": 66,
+   "topic": "concession",
+   "s": "The study was [useful], [albeit] [limit] [to] one region.",
+   "answer": 2,
+   "fix": "limited",
+   "explain": "albeit 後面接形容詞或分詞：albeit limited to one region。",
+   "level": "C1"
+  },
+  {
+   "id": 67,
+   "topic": "nominal",
+   "s": "The [rapid] [grow] of online shopping [has affected] [traditional] shops.",
+   "answer": 1,
+   "fix": "growth",
+   "explain": "形容詞 rapid 後面要名詞：growth。",
+   "level": "C1"
+  },
+  {
+   "id": 68,
+   "topic": "nominal",
+   "s": "The team [made] research [into] the [causes] of [the] decline in bee numbers.",
+   "answer": 0,
+   "fix": "conducted / carried out",
+   "explain": "research 的搭配是 conduct / carry out / do research，不說 make research。",
+   "level": "C1"
+  },
+  {
+   "id": 69,
+   "topic": "nominal",
+   "s": "Pollution has a [serious] [affect] [on] the health of [children].",
+   "answer": 1,
+   "fix": "effect",
+   "explain": "affect 是動詞，名詞要用 effect：have an effect on。",
+   "level": "C1"
+  },
+  {
+   "id": 70,
+   "topic": "nominal",
+   "s": "Rising [sea levels] [pose] a [serious threaten] [to] coastal cities.",
+   "answer": 2,
+   "fix": "serious threat",
+   "explain": "pose a threat 中 threat 是名詞；threaten 是動詞。",
+   "level": "C1"
+  },
+  {
+   "id": 71,
+   "topic": "hedging",
+   "s": "The [evidence] [proves] that this drug [may] [reduce] the risk of heart disease.",
+   "answer": 1,
+   "fix": "suggests",
+   "explain": "proves（證明）和 may（可能）互相矛盾；學術寫作用 suggests 比較恰當。",
+   "level": "C1"
+  },
+  {
+   "id": 72,
+   "topic": "hedging",
+   "s": "Young people [tends] to [spend] more time [online] than [older] adults.",
+   "answer": 0,
+   "fix": "tend",
+   "explain": "主詞 Young people 是複數，用 tend。",
+   "level": "C1"
+  },
+  {
+   "id": 73,
+   "topic": "hedging",
+   "s": "It [could] [be argue] that [the policy] has done more [harm] than good.",
+   "answer": 1,
+   "fix": "be argued",
+   "explain": "It could be argued that … 要用被動：be argued。",
+   "level": "C1"
+  },
+  {
+   "id": 74,
+   "topic": "hedging",
+   "s": "[Arguable], this is [the most] [serious] problem [facing] cities today.",
+   "answer": 0,
+   "fix": "Arguably",
+   "explain": "修飾整句要用副詞 Arguably。",
+   "level": "C1"
+  }
+ ]
+}
