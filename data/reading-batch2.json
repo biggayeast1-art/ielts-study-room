@@ -1,0 +1,437 @@
+{
+ "source": "Original passages written for this project. IELTS Academic style, about band 6.5 to 7.5 difficulty, 600 to 700 words each.",
+ "count": 5,
+ "passages": [
+  {
+   "id": 4,
+   "title": "The Quiet Crisis of Pollinators",
+   "topic": "Biology",
+   "level": "C1",
+   "minutes": 18,
+   "text": "Roughly three-quarters of the world's leading food crops depend to some extent on animal pollination, yet the insects that perform this service rarely receive public attention until something goes wrong. Over the past few decades, beekeepers in Europe and North America have reported unusually high winter losses of honeybee colonies, and surveys of wild bees, butterflies and hoverflies suggest that many species have become less abundant or have disappeared from parts of their former range.\n\nIdentifying a single cause has proved impossible. Researchers now tend to describe pollinator decline as the result of several pressures acting at the same time. The first is the loss of habitat. As meadows, hedgerows and field margins have been converted into large areas of a single crop, the variety of flowers available to insects throughout the year has fallen. A field of oilseed rape may provide a short burst of food in spring, but once flowering ends, the landscape can offer very little.\n\nThe second pressure is chemical. Certain pesticides, particularly a group known as neonicotinoids, have attracted intense scrutiny. These substances are absorbed by the whole plant, so traces can appear in pollen and nectar. Laboratory and field studies have shown that even small doses may affect the ability of bees to navigate and to find their way back to the hive. In 2018 the European Union restricted the outdoor use of three neonicotinoids, although the decision remains controversial among farmers, who argue that alternative treatments are less effective and sometimes more harmful.\n\nDisease and parasites form a third factor. The varroa mite, which feeds on honeybees and spreads viruses between them, has become established on almost every continent. Commercial movement of hives, which allows farmers to rent colonies for pollination, can also help pathogens travel long distances. Finally, climate change appears to be altering the timing of flowering in some regions, so that plants and the insects that feed on them are no longer active at exactly the same time.\n\nIt is worth noting that honeybees, the species most familiar to the public, are in some ways the least threatened. Because they are managed by humans, colonies that die can be replaced by dividing healthy ones or buying new queens. Wild pollinators have no such support. Moreover, studies of crop fields have found that wild insects often make a significant contribution to pollination even where honeybees are present, and that fields visited by a greater variety of species tend to produce more reliable harvests.\n\nResponses to the problem have taken several forms. Some governments now pay farmers to leave strips of wildflowers along the edges of fields or to reduce mowing on roadside verges. Cities have also begun to play a part: gardens, parks and even green roofs can offer flowers over a longer season than intensively farmed countryside. Citizen science projects, in which members of the public count insects in their gardens, have helped researchers collect data over much larger areas than would otherwise be possible.\n\nThere are, however, limits to what such measures can achieve on their own. Ecologists warn that small patches of habitat need to be connected so that insect populations are not isolated, and that long-term monitoring is essential if the effects of any policy are to be measured accurately. Without reliable data, it is difficult to tell whether a recovery in one year reflects a genuine trend or simply favourable weather.",
+   "questions": [
+    {
+     "type": "tfng",
+     "q": "Scientists have identified habitat loss as the single main cause of pollinator decline.",
+     "answer": "FALSE",
+     "explain": "第二段：Identifying a single cause has proved impossible，是多重壓力同時作用。"
+    },
+    {
+     "type": "tfng",
+     "q": "Traces of neonicotinoids can be found in the pollen and nectar of treated plants.",
+     "answer": "TRUE",
+     "explain": "第三段：These substances are absorbed by the whole plant, so traces can appear in pollen and nectar。"
+    },
+    {
+     "type": "tfng",
+     "q": "Farmers generally welcomed the European Union's restrictions on neonicotinoids.",
+     "answer": "FALSE",
+     "explain": "第三段：the decision remains controversial among farmers，農民有反對意見。"
+    },
+    {
+     "type": "tfng",
+     "q": "The varroa mite was first discovered in Asia.",
+     "answer": "NOT GIVEN",
+     "explain": "文章只說牠已在幾乎每個大陸出現，沒有提到最早在哪裡發現。"
+    },
+    {
+     "type": "mcq",
+     "q": "According to the passage, why are honeybees less threatened than wild pollinators?",
+     "options": [
+      "A. They are resistant to pesticides.",
+      "B. They visit a wider variety of flowers.",
+      "C. They are not affected by the varroa mite.",
+      "D. Humans can replace colonies that are lost."
+     ],
+     "answer": "D",
+     "explain": "第五段：colonies that die can be replaced by dividing healthy ones or buying new queens。"
+    },
+    {
+     "type": "mcq",
+     "q": "What do ecologists say is necessary for conservation measures to work?",
+     "options": [
+      "A. Larger farms with a single crop",
+      "B. More honeybee hives in cities",
+      "C. Connected habitats and long-term monitoring",
+      "D. A complete ban on all pesticides"
+     ],
+     "answer": "C",
+     "explain": "最後一段：small patches of habitat need to be connected … long-term monitoring is essential。"
+    },
+    {
+     "type": "fill",
+     "q": "Some governments pay farmers to leave strips of ________ at the edges of fields.",
+     "answer": [
+      "wildflowers",
+      "wild flowers"
+     ],
+     "explain": "第六段：pay farmers to leave strips of wildflowers along the edges of fields。"
+    },
+    {
+     "type": "fill",
+     "q": "Members of the public who count insects in their gardens take part in ________ projects.",
+     "answer": [
+      "citizen science"
+     ],
+     "explain": "第六段：Citizen science projects, in which members of the public count insects。"
+    }
+   ],
+   "key_words": [
+    "abundant",
+    "scrutiny",
+    "pathogen",
+    "pesticide",
+    "controversial",
+    "contribution",
+    "monitoring",
+    "genuine",
+    "isolated",
+    "intensively"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Does Speaking Two Languages Change the Brain?",
+   "topic": "Psychology",
+   "level": "C1",
+   "minutes": 18,
+   "text": "For much of the twentieth century, bilingualism was viewed with suspicion by many educators. Some early studies reported that children who grew up with two languages performed worse on intelligence tests, and parents were sometimes advised to use only one language at home. Later researchers pointed out serious weaknesses in this work: many of the bilingual children tested came from poorer families, and they were often assessed in a language they did not speak well. Once such factors were taken into account, the apparent disadvantage largely disappeared.\n\nFrom the 1960s onwards, the pendulum began to swing in the opposite direction. A number of studies suggested that bilingual people might enjoy cognitive advantages, particularly in what psychologists call executive function: the set of mental skills that allow us to focus attention, ignore distractions and switch between tasks. The theory behind this idea is straightforward. A bilingual speaker's two languages are thought to be active at the same time, so the brain must constantly select one and suppress the other. Over many years, this exercise might strengthen the general ability to control attention.\n\nThe idea proved extremely popular, both with the media and with parents eager to give their children an advantage. However, the evidence has become less clear-cut in recent years. Several large studies, some involving thousands of participants, have failed to find a consistent bilingual advantage in executive function. Critics have also suggested that the earlier literature may have been affected by publication bias, the tendency of journals to publish positive results more readily than studies that find no effect.\n\nOne reason for the conflicting findings may be that bilingualism is not a single experience. A person who learned two languages from birth and uses both every day is very different from someone who studied a second language at school and rarely speaks it. The age at which a language is learned, how often it is used, and whether the speaker regularly switches between languages within a single conversation may all matter. Studies that treat bilinguals as one uniform group may therefore hide real but smaller effects.\n\nA separate line of research has examined ageing. Some studies of hospital patients have reported that bilingual people tend to show symptoms of dementia several years later than monolingual people with similar levels of brain damage. Researchers who support this view describe the effect as a form of cognitive reserve: the brain becomes better at compensating for damage, even though the damage itself is not prevented. Yet here too the results are mixed, and some studies of the general population have found no such delay.\n\nWhat, then, can parents and learners conclude? Most researchers agree on at least two points. First, there is no good evidence that learning two languages harms children's intellectual development, which was the original fear. Second, the practical benefits of speaking another language, including access to other cultures, wider career options and the ability to communicate with more people, do not depend on whether it also improves performance on laboratory tests. In other words, the case for learning languages remains strong even if the most dramatic claims about brain training turn out to be exaggerated.",
+   "questions": [
+    {
+     "type": "tfng",
+     "q": "Early studies that found disadvantages for bilingual children did not take family income into account.",
+     "answer": "TRUE",
+     "explain": "第一段：many of the bilingual children tested came from poorer families，且之後把這些因素納入考量後劣勢就消失了。"
+    },
+    {
+     "type": "tfng",
+     "q": "Recent large studies have consistently confirmed that bilinguals have better executive function.",
+     "answer": "FALSE",
+     "explain": "第三段：Several large studies … have failed to find a consistent bilingual advantage。"
+    },
+    {
+     "type": "tfng",
+     "q": "Most bilingual children in Europe learn their second language at school.",
+     "answer": "NOT GIVEN",
+     "explain": "文章沒有提到歐洲雙語兒童在哪裡學第二語言。"
+    },
+    {
+     "type": "tfng",
+     "q": "Some hospital studies found that bilingual patients showed symptoms of dementia later than monolingual patients with similar brain damage.",
+     "answer": "TRUE",
+     "explain": "第五段：bilingual people tend to show symptoms of dementia several years later than monolingual people with similar levels of brain damage。"
+    },
+    {
+     "type": "mcq",
+     "q": "What does the writer suggest about the conflicting research findings?",
+     "options": [
+      "A. They may arise because bilinguals have very different experiences.",
+      "B. They prove that bilingualism has no effect on the brain.",
+      "C. They are caused by poor translation of tests.",
+      "D. They show that monolingual people are more intelligent."
+     ],
+     "answer": "A",
+     "explain": "第四段：bilingualism is not a single experience … Studies that treat bilinguals as one uniform group may hide real but smaller effects。"
+    },
+    {
+     "type": "mcq",
+     "q": "What is the writer's main conclusion?",
+     "options": [
+      "A. Parents should avoid raising children with two languages.",
+      "B. Brain-training claims about bilingualism are completely false.",
+      "C. Bilingualism always delays dementia.",
+      "D. Learning languages is worthwhile regardless of laboratory results."
+     ],
+     "answer": "D",
+     "explain": "最後一段：the case for learning languages remains strong even if the most dramatic claims … turn out to be exaggerated。"
+    },
+    {
+     "type": "fill",
+     "q": "The tendency of journals to prefer positive results is known as ________.",
+     "answer": [
+      "publication bias"
+     ],
+     "explain": "第三段：publication bias, the tendency of journals to publish positive results more readily。"
+    },
+    {
+     "type": "fill",
+     "q": "The brain's improved ability to compensate for damage is described as cognitive ________.",
+     "answer": [
+      "reserve"
+     ],
+     "explain": "第五段：a form of cognitive reserve。"
+    }
+   ],
+   "key_words": [
+    "suspicion",
+    "assess",
+    "cognitive",
+    "suppress",
+    "consistent",
+    "bias",
+    "uniform",
+    "compensate",
+    "exaggerated",
+    "intellectual"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "How Printing Changed the Spread of Ideas",
+   "topic": "History",
+   "level": "C1",
+   "minutes": 18,
+   "text": "Before the middle of the fifteenth century, almost every book in Europe was copied by hand. A skilled scribe might take months to produce a single volume, and books were consequently rare and expensive objects, owned mainly by monasteries, universities and wealthy individuals. Printing with carved wooden blocks had been practised in East Asia for centuries, and movable type made of ceramic and later metal had also been developed there. In Europe, however, it was the press developed by Johannes Gutenberg in the German city of Mainz around 1450 that transformed book production.\n\nGutenberg's achievement was not a single invention but a combination of techniques. He devised a method of casting large numbers of identical metal letters, an oil-based ink that would stick to metal, and a press adapted from those used to make wine and olive oil. Together, these allowed a small workshop to produce hundreds of copies of a text in the time a scribe would need for one. Within fifty years, printing presses had been established in more than two hundred European towns, and millions of books had been produced.\n\nThe effects of this change were far-reaching, although historians continue to debate their exact nature. One clear consequence was a dramatic fall in the price of books, which made reading material available to merchants, craftsmen and other groups who had previously had little access to it. Printing also made texts more standardised. When books were copied by hand, each new copy introduced errors; printed editions, by contrast, allowed thousands of readers in different places to consult exactly the same version of a text.\n\nThis standardisation had important implications for scholarship and science. Scholars could now compare observations, correct mistakes in later editions and build on each other's work more easily. Some historians argue that the scientific revolution of the sixteenth and seventeenth centuries would have been impossible without the printing press. Others are more cautious, pointing out that printers also reproduced many inaccurate and superstitious works, and that the new technology spread falsehoods as efficiently as it spread knowledge.\n\nPrinting also played a role in religious and political change. Pamphlets, short and cheap publications, could be produced quickly and distributed widely, allowing writers to reach large audiences in a matter of weeks. Authorities soon recognised the power of the press and attempted to control it through licensing systems and lists of banned books. These efforts were only partly successful, as printers in one territory could publish works that were forbidden in another.\n\nIt is important not to exaggerate how quickly literacy spread. For several generations after Gutenberg, the majority of Europeans still could not read, and many people encountered printed texts by hearing them read aloud in churches, markets or taverns. Rising literacy depended on other developments as well, including the growth of schools and towns. Nevertheless, by making written material cheaper and more plentiful, printing created the conditions in which mass literacy could eventually develop.\n\nToday, the comparison between the printing press and the internet has become commonplace. Both technologies reduced the cost of sharing information, weakened the control of traditional authorities and raised concerns about the reliability of what was being circulated. Whether the internet will prove as transformative in the long run is, of course, a question that only future historians will be able to answer.",
+   "questions": [
+    {
+     "type": "tfng",
+     "q": "Gutenberg became wealthy as a result of his printing business.",
+     "answer": "NOT GIVEN",
+     "explain": "文章沒有提到古騰堡是否因此致富。"
+    },
+    {
+     "type": "tfng",
+     "q": "Gutenberg invented every part of his printing system himself without borrowing existing technology.",
+     "answer": "FALSE",
+     "explain": "第二段：a press adapted from those used to make wine and olive oil，他借用了既有的壓榨機技術，是「多種技術的組合」。"
+    },
+    {
+     "type": "tfng",
+     "q": "Within fifty years of Gutenberg's press, printing had spread to more than two hundred European towns.",
+     "answer": "TRUE",
+     "explain": "第二段：Within fifty years, printing presses had been established in more than two hundred European towns。"
+    },
+    {
+     "type": "tfng",
+     "q": "All historians agree that the scientific revolution depended on printing.",
+     "answer": "FALSE",
+     "explain": "第四段：Others are more cautious，並非所有歷史學家都同意。"
+    },
+    {
+     "type": "mcq",
+     "q": "According to the passage, what was one advantage of printed books over handwritten copies?",
+     "options": [
+      "A. They were more beautifully decorated.",
+      "B. They contained no false information.",
+      "C. Readers in different places could use the same version.",
+      "D. They could only be bought by universities."
+     ],
+     "answer": "C",
+     "explain": "第三段：printed editions allowed thousands of readers in different places to consult exactly the same version。"
+    },
+    {
+     "type": "mcq",
+     "q": "What does the writer say about literacy after the invention of printing?",
+     "options": [
+      "A. It rose slowly and also depended on schools and towns.",
+      "B. Most Europeans could read within fifty years.",
+      "C. It fell because books were controlled by authorities.",
+      "D. It was unaffected by the price of books."
+     ],
+     "answer": "A",
+     "explain": "第六段：For several generations … the majority still could not read … depended on the growth of schools and towns。"
+    },
+    {
+     "type": "fill",
+     "q": "Short, cheap publications that spread ideas quickly were called ________.",
+     "answer": [
+      "pamphlets"
+     ],
+     "explain": "第五段：Pamphlets, short and cheap publications。"
+    },
+    {
+     "type": "fill",
+     "q": "Authorities tried to control printing through licensing systems and lists of ________.",
+     "answer": [
+      "banned books"
+     ],
+     "explain": "第五段：licensing systems and lists of banned books。"
+    }
+   ],
+   "key_words": [
+    "consequently",
+    "devise",
+    "identical",
+    "standardised",
+    "implication",
+    "cautious",
+    "superstitious",
+    "distribute",
+    "literacy",
+    "transformative"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Turning Seawater into Drinking Water",
+   "topic": "Technology and Environment",
+   "level": "C1",
+   "minutes": 18,
+   "text": "Although water covers most of the Earth's surface, only a small fraction of it is fresh water that can be easily used by humans, and much of that is locked in ice or deep underground. As populations grow and droughts become more frequent in some regions, governments are looking for new sources of supply. One option that has expanded rapidly is desalination: the removal of salt from seawater or from salty groundwater.\n\nThere are two main approaches. The older method, thermal desalination, involves heating water until it evaporates and then collecting the vapour, which leaves the salt behind. This process is reliable but requires very large amounts of energy, which is why it has been most common in countries with plentiful oil and gas, such as those around the Persian Gulf. The second approach, reverse osmosis, pushes seawater at high pressure through membranes with extremely small pores. Water molecules pass through, while most dissolved salts are held back. Improvements in membrane design and in devices that recover energy from the high-pressure water have made reverse osmosis considerably cheaper over recent decades, and it is now the dominant technology for new plants.\n\nDespite these advances, desalinated water remains more expensive than water taken from rivers or lakes in most places. Energy is the largest single operating cost, and this raises a further concern. If desalination plants are powered by fossil fuels, they add to the greenhouse gas emissions that contribute to climate change, which may in turn make droughts worse. For this reason, several new projects have been linked to solar or wind power, although the variable nature of these sources creates challenges for plants that work most efficiently when operated continuously.\n\nA second environmental issue concerns the brine, the highly concentrated salt water left over after fresh water has been extracted. For every litre of drinking water produced, plants typically generate more than a litre of brine, which may also contain chemicals used to clean the membranes. When this is released back into the sea, it tends to sink and spread along the sea floor, where it can harm organisms that are not adapted to high salt levels. Engineers try to reduce this impact by using diffusers that mix the brine quickly with surrounding water, and some researchers are investigating ways to extract useful minerals from it.\n\nThe intake of seawater can also cause problems. Fish larvae and other small creatures may be drawn into the system and killed. Modern plants increasingly use intakes placed beneath the sea floor or fitted with screens and low-speed openings that allow animals to escape.\n\nSupporters of desalination argue that, for coastal cities facing severe shortages, it offers a supply that does not depend on rainfall. Critics respond that it can encourage wasteful consumption and divert investment away from cheaper measures such as repairing leaking pipes, recycling wastewater and charging prices that reflect the true cost of water. Many experts now suggest that desalination should be seen as one part of a broader strategy rather than as a complete solution. In their view, the most sensible approach is to reduce demand and reuse water wherever possible, and to turn to the sea only when these options have been exhausted.",
+   "questions": [
+    {
+     "type": "tfng",
+     "q": "Most of the fresh water on Earth is easy for people to use.",
+     "answer": "FALSE",
+     "explain": "第一段：only a small fraction … can be easily used by humans, and much of that is locked in ice or deep underground。"
+    },
+    {
+     "type": "tfng",
+     "q": "Thermal desalination has been widely used in countries with large supplies of oil and gas.",
+     "answer": "TRUE",
+     "explain": "第二段：most common in countries with plentiful oil and gas, such as those around the Persian Gulf。"
+    },
+    {
+     "type": "tfng",
+     "q": "The first reverse osmosis plant was built in the United States.",
+     "answer": "NOT GIVEN",
+     "explain": "文章沒有提到第一座逆滲透廠在哪裡。"
+    },
+    {
+     "type": "tfng",
+     "q": "Desalinated water is now cheaper than river water in most countries.",
+     "answer": "FALSE",
+     "explain": "第三段：desalinated water remains more expensive than water taken from rivers or lakes in most places。"
+    },
+    {
+     "type": "mcq",
+     "q": "Why can solar and wind power be difficult to use for desalination?",
+     "options": [
+      "A. They produce too much energy.",
+      "B. They increase the amount of brine.",
+      "C. They damage the membranes.",
+      "D. Their supply varies, but plants work best continuously."
+     ],
+     "answer": "D",
+     "explain": "第三段：the variable nature of these sources creates challenges for plants that work most efficiently when operated continuously。"
+    },
+    {
+     "type": "mcq",
+     "q": "What do critics of desalination argue?",
+     "options": [
+      "A. It cannot produce safe drinking water.",
+      "B. It may draw money away from cheaper water-saving measures.",
+      "C. It should replace all other water sources.",
+      "D. It is only suitable for inland cities."
+     ],
+     "answer": "B",
+     "explain": "第六段：divert investment away from cheaper measures such as repairing leaking pipes。"
+    },
+    {
+     "type": "fill",
+     "q": "The concentrated salt water left after fresh water is removed is called ________.",
+     "answer": [
+      "brine"
+     ],
+     "explain": "第四段：the brine, the highly concentrated salt water left over。"
+    },
+    {
+     "type": "fill",
+     "q": "Engineers use ________ to mix the brine quickly with surrounding seawater.",
+     "answer": [
+      "diffusers"
+     ],
+     "explain": "第四段：using diffusers that mix the brine quickly with surrounding water。"
+    }
+   ],
+   "key_words": [
+    "fraction",
+    "evaporate",
+    "membrane",
+    "dissolve",
+    "considerably",
+    "dominant",
+    "concentrated",
+    "extract",
+    "divert",
+    "exhausted"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "The Rise of the Gig Economy",
+   "topic": "Work and Society",
+   "level": "C1",
+   "minutes": 18,
+   "text": "The term gig economy refers to a labour market in which short-term tasks or freelance work replace permanent jobs. The word gig, originally used by musicians to describe a single performance, has come to cover a wide range of activities, from delivering food and driving passengers to designing websites and translating documents. What distinguishes the modern gig economy from earlier forms of casual work is the role of digital platforms, which match workers with customers through smartphone applications and take a percentage of each payment.\n\nSupporters emphasise the flexibility that this model offers. Workers can, in principle, choose when and how much they work, which may suit students, parents with caring responsibilities or people who want to earn extra income alongside another job. For customers, platforms have made many services quicker and more convenient, and for businesses, the ability to hire workers only when they are needed can reduce costs considerably.\n\nCritics, however, argue that this flexibility often benefits companies far more than workers. Because most platforms classify their workers as independent contractors rather than employees, they are generally not required to provide benefits such as sick pay, paid holidays or pension contributions. Earnings can also be unpredictable. Prices may be set by algorithms that change according to demand, and workers who decline too many tasks may find that they are offered less work in future. Surveys in several countries have suggested that a significant proportion of gig workers depend on platform work as their main source of income, rather than using it simply to top up other earnings.\n\nThe question of employment status has led to a series of legal disputes. In some cases, courts have ruled that drivers or couriers should be treated as workers entitled to minimum wage and holiday pay, on the grounds that the platform controls key aspects of their work, such as pricing and the allocation of tasks. In others, courts have accepted the companies' argument that workers are genuinely self-employed because they can work for competing platforms and refuse jobs. Some governments have attempted to create an intermediate category that offers certain protections without full employee status, though such proposals have been criticised from both sides.\n\nThe effects of the gig economy also extend beyond individual workers. Economists point out that if a growing share of the workforce lacks pensions and insurance, the cost of supporting people in old age or illness may eventually fall on the state. On the other hand, platforms may help people who struggle to find conventional employment, such as recent migrants or those with gaps in their work history, to enter the labour market.\n\nMeasuring the size of the gig economy is surprisingly difficult. Official statistics were designed for a world in which most people had one main job, and many surveys do not ask about occasional platform work. Estimates of the share of adults involved therefore vary widely depending on how gig work is defined and whether people who earn only small amounts are included.\n\nWhat seems clear is that digital platforms are unlikely to disappear. The central policy challenge is to find ways of preserving the convenience and flexibility that many people value while ensuring that those who rely on this work have adequate security and a fair share of the value they help to create.",
+   "questions": [
+    {
+     "type": "tfng",
+     "q": "Supporters say that gig work can help businesses reduce their costs.",
+     "answer": "TRUE",
+     "explain": "第二段：for businesses, the ability to hire workers only when they are needed can reduce costs considerably。"
+    },
+    {
+     "type": "tfng",
+     "q": "Platforms are usually required to give their workers paid holidays.",
+     "answer": "FALSE",
+     "explain": "第三段：they are generally not required to provide benefits such as … paid holidays。"
+    },
+    {
+     "type": "tfng",
+     "q": "Gig workers earn more on average than permanent employees.",
+     "answer": "NOT GIVEN",
+     "explain": "文章沒有比較零工與正職員工的平均收入。"
+    },
+    {
+     "type": "tfng",
+     "q": "Courts in all countries have reached the same decision about gig workers' employment status.",
+     "answer": "FALSE",
+     "explain": "第四段：有些法院判定是勞工，有些接受是自雇，判決不一致。"
+    },
+    {
+     "type": "mcq",
+     "q": "According to the passage, why might the state eventually face higher costs?",
+     "options": [
+      "A. Many workers may lack pensions and insurance.",
+      "B. Platforms do not pay any taxes.",
+      "C. Governments must build more digital platforms.",
+      "D. Customers will stop using traditional services."
+     ],
+     "answer": "A",
+     "explain": "第五段：if a growing share of the workforce lacks pensions and insurance, the cost … may eventually fall on the state。"
+    },
+    {
+     "type": "mcq",
+     "q": "Why is it difficult to measure the size of the gig economy?",
+     "options": [
+      "A. Platforms refuse to share any data.",
+      "B. Most gig workers live abroad.",
+      "C. Official statistics were designed for people with one main job.",
+      "D. Gig work is illegal in many countries."
+     ],
+     "answer": "C",
+     "explain": "第六段：Official statistics were designed for a world in which most people had one main job。"
+    },
+    {
+     "type": "fill",
+     "q": "Most platforms classify their workers as independent ________.",
+     "answer": [
+      "contractors"
+     ],
+     "explain": "第三段：classify their workers as independent contractors rather than employees。"
+    },
+    {
+     "type": "fill",
+     "q": "Prices on some platforms are set by ________ that respond to demand.",
+     "answer": [
+      "algorithms"
+     ],
+     "explain": "第三段：Prices may be set by algorithms that change according to demand。"
+    }
+   ],
+   "key_words": [
+    "freelance",
+    "distinguish",
+    "flexibility",
+    "classify",
+    "unpredictable",
+    "algorithm",
+    "entitled",
+    "intermediate",
+    "conventional",
+    "adequate"
+   ]
+  }
+ ]
+}
